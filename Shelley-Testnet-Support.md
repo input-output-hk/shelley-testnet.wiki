@@ -1,3 +1,3 @@
-# Known Issues
+## Known Issues
 
-# Frequently Asked Questions
+## Frequently Asked Questions
