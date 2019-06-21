@@ -1,0 +1,43 @@
+
+Follow the instructions below or watch these video tutorials:
+
+-   [Installing Jormungandr in linux](https://youtu.be/dhri33gWdgU)
+-   [Install Jormungandr in Windows using WSL](https://youtu.be/315bQKSTdZA)
+
+Here are the steps to install jormungandr  from source.
+First you need to have configured [rustup](https://www.rust-lang.org/tools/install).
+
+<a id="code-snippet--installation-process"></a>
+```bash
+#Create a directory to store our experiments
+mkdir -p ~/jor-test
+cd ~/jor-test
+
+#Get the source code
+git clone https://github.com/input-output-hk/jormungandr
+cd jormungandr
+git submodule update --init --recursive
+
+# Install and make the executables available in the PATH
+cargo install --force --path jormungandr
+cargo install --force --path jcli
+
+# Make scripts exectuable
+chmod +x ./scripts/bootstrap
+```
+
+
+## Verify that jcli is installed 
+
+Let's check if the jcli got installed.
+
+<a id="code-snippet--verify-jcli-installed"></a>
+```bash
+jcli -V
+```
+
+```text
+jcli 0.2.1
+```
+
+We see the version of jcli that has been installed, so far so good.
