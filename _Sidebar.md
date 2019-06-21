@@ -1,0 +1,6 @@
+- How To
+  - [Install from source](./How-to-install-from-source)
+  - [Start a self node](./How-to-start-self-node)
+  - [Send from faucet to account](./How-to-send-money-from-faucet-to-account)
+  - [Delegate from new account](./How-to-delegate-from-new-account)
+- [FAQ](Shelley-Testnet-Support)
