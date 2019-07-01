@@ -4,3 +4,5 @@
   - [Send from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
   - [How to delegate from a new account](How-to-delegate-from-a-new-account)
 - [FAQ](Shelley-Testnet-Support)
+- Weekly Reports
+  - [28 june 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-one-w-e-28th-june-2019/24881)
