@@ -10,7 +10,7 @@ The `create-account-and-delegate.sh` script is automatically generated when you 
 In order to check the delegation functionality you need to execute the below steps:
 
 1. create the required files using the `bootstrap` script (BFT or Genesis-Praos modes)
-  - EX: `bash bootstrap -p 8607 -g -s 2`
+  - EX: `bash bootstrap -g -s 2`  or  `bash bootstrap -b`
 2. start the node using the suggested command
  -  `jormungandr --genesis-block ./block-0.bin --config ./config.yaml --secret ./pool-secret1.yaml`
 3. execute the `create-account-and-delegate.sh` script
