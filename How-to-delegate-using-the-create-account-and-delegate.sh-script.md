@@ -30,7 +30,7 @@ The `create-account-and-delegate.sh` script executes the following operations:
 ## How to interpret the delegation script logs
 
 We check that both transactions (steps 2 and 5 from above) were included in a block.
-- below we can see that there are 2 transactions - one included in block 34 (sending funds from Faucet to Account) and other included in block 64 (the delegation one).
+- below we can see that there are 2 transactions - one included in **block 34** (sending funds from Faucet to Account) and other included in **block 64** (the delegation one).
 
 ```text
  ##Check the node logs (to confirm that the transaction was included into a node)
@@ -52,8 +52,8 @@ We check that both transactions (steps 2 and 5 from above) were included in a bl
 ```
 
 Next, we check the Account delegation status.
- - delegation: this is the value of the Stake Pool ID to which the account delegated its stake
- - value: this is the delegated value (= account_value - tx_fee = 1000 - 10 = 990)
+ - **delegation**: this is the value of the Stake Pool ID to which the account delegated its stake
+ - **value**: this is the delegated value (= account_value - tx_fee = 1000 - 10 = 990)
 
 ```text
 counter: 1
