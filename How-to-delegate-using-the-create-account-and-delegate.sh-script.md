@@ -60,3 +60,5 @@ counter: 1
 delegation: 29849b4f512162fc4c6e374197aeb02942edb3fbe060c6d95b84e7f96d5a7c41
 value: 990
 ```
+
+**Conclusion**: delegation worked well and we delegated 990 Lovelaces from an Account address to the Stake Pool with ID: `29849b4f512162fc4c6e374197aeb02942edb3fbe060c6d95b84e7f96d5a7c41`
