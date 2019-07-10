@@ -1,36 +1,31 @@
-- [Nix for stakepool oparators](#org9852888)
-  - [Problems installing software](#org79db497)
-  - [What is Nix?](#org69bfb08)
-  - [Dependencies visualized](#orgc649b47)
-    - [SemVer Semantic versioning](#org2f5a8d7)
-    - [SemVer Visualized](#orgbfdb98b)
-  - [Hash versioning](#org767b99b)
-    - [Benefits of Hash versioning](#orgd220e97)
-  - [How does Nix avoid dependency hell?](#org6fe20e9)
-    - [No Naming Collisions](#orgb29cac7)
-    - [No duplicated downloads](#org37e52ee)
-    - [No broken installs](#orga1bda80)
-  - [Create temporary environments](#org2c1cad7)
-  - [Install jormungandr using Nix](#orgfc0fbfb)
-    - [Some Experiments](#org58ec9f8)
-  - [How does Nix enable Rollbacks?](#org10d5409)
-  - [Setting up a multiple stakepool operation](#org5b8f206)
-  - [Nix disadvantages](#org02b377c)
-  - [Next steps](#org228ca30)
-- [Installing Nix and Shelley Testnet](#org4083d1b)
-  - [Easy way](#orgdcbae05)
-  - [The standard way](#orgeb187ef)
-- [Setting up a Shelley self node](#org2095fdd)
-  - [Sending money to a new account](#orgc45aab0)
+- [Nix for stakepool oparators](#orgf8a93b2)
+  - [Problems installing software](#orgdb6a31e)
+  - [What is Nix?](#org57730b3)
+  - [Dependencies visualized](#orgc8a62fa)
+    - [SemVer Semantic versioning](#orgf7d3ec3)
+    - [SemVer Visualized](#org4aaad9d)
+  - [Hash versioning](#org7afe352)
+    - [Benefits of Hash versioning](#orgb00df5e)
+  - [How does Nix avoid dependency hell?](#org365ea36)
+    - [No Naming Collisions](#orgb026dbd)
+    - [No duplicated downloads](#orgf533b67)
+    - [No broken installs](#orgcf60765)
+  - [Create temporary environments](#org24f8b27)
+  - [Install jormungandr using Nix](#org86f5b0c)
+    - [Some Experiments](#org45e4e0e)
+  - [How does Nix enable Rollbacks?](#orgbee0948)
+  - [Setting up a multiple stakepool operation](#orgd930802)
+  - [Nix disadvantages](#org3f92cc3)
+  - [Next steps](#org036bc20)
 
 
 
-<a id="org9852888"></a>
+<a id="orgf8a93b2"></a>
 
 # Nix for stakepool oparators
 
 
-<a id="org79db497"></a>
+<a id="orgdb6a31e"></a>
 
 ## Problems installing software
 
@@ -46,7 +41,7 @@ All this problems can be easily be avoided with Nix.
 </div>
 
 
-<a id="org69bfb08"></a>
+<a id="org57730b3"></a>
 
 ## What is Nix?
 
@@ -62,7 +57,7 @@ In particular Nix is interesting for a Stakepool operator as a Package manager o
 </div>
 
 
-<a id="orgc649b47"></a>
+<a id="orgc8a62fa"></a>
 
 ## Dependencies visualized
 
@@ -85,7 +80,7 @@ All of those numbers try to follow a guideline called Semantic Versioning (SemVe
 </div>
 
 
-<a id="org2f5a8d7"></a>
+<a id="orgf7d3ec3"></a>
 
 ### SemVer Semantic versioning
 
@@ -107,14 +102,14 @@ Nix avoid this problem using hash versioning.
 </div>
 
 
-<a id="orgbfdb98b"></a>
+<a id="org4aaad9d"></a>
 
 ### SemVer Visualized
 
 ![img](./images/nix_semver2.png)
 
 
-<a id="org767b99b"></a>
+<a id="org7afe352"></a>
 
 ## Hash versioning
 
@@ -134,7 +129,7 @@ We have links between hashes.
 All of this hashes and their packages are stored in the **/nix** directory.
 
 
-<a id="orgd220e97"></a>
+<a id="orgb00df5e"></a>
 
 ### Benefits of Hash versioning
 
@@ -145,7 +140,7 @@ A nice result of using hashes as the name has the properties packages:
 -   Can't be duplicated
 
 
-<a id="org6fe20e9"></a>
+<a id="org365ea36"></a>
 
 ## How does Nix avoid dependency hell?
 
@@ -159,7 +154,7 @@ All of this avoids dependency hell. Now if there was a new software that require
 ![img](./images/nix_new_dependency.png)
 
 
-<a id="orgb29cac7"></a>
+<a id="orgb026dbd"></a>
 
 ### No Naming Collisions
 
@@ -171,7 +166,7 @@ Even if the developers kept the same version number, but the binary was a little
 ![img](./images/nix_new_dependency_same_name.png)
 
 
-<a id="org37e52ee"></a>
+<a id="orgf533b67"></a>
 
 ### No duplicated downloads
 
@@ -180,7 +175,7 @@ Nix doesn't download packages that already exist in the local computer. Even if 
 ![img](./images/nix_no_repetead_downloads.png)
 
 
-<a id="orga1bda80"></a>
+<a id="orgcf60765"></a>
 
 ### No broken installs
 
@@ -194,7 +189,7 @@ When deleting a package it only deletes those libraries that are not dependencie
 ![img](./images/nix_deleted_packgaes.png)
 
 
-<a id="org2c1cad7"></a>
+<a id="org24f8b27"></a>
 
 ## Create temporary environments
 
@@ -212,7 +207,7 @@ nix-shell $URL_OF_CONFIGURATION
 ```
 
 
-<a id="orgfc0fbfb"></a>
+<a id="org86f5b0c"></a>
 
 ## Install jormungandr using Nix
 
@@ -280,7 +275,7 @@ nix-shell $URL_OF_CONFIGURATION
     ```
 
 
-<a id="org58ec9f8"></a>
+<a id="org45e4e0e"></a>
 
 ### Some Experiments
 
@@ -335,7 +330,7 @@ Let's do some experiments
         ```
 
 
-<a id="org10d5409"></a>
+<a id="orgbee0948"></a>
 
 ## How does Nix enable Rollbacks?
 
@@ -348,7 +343,7 @@ nix-env rollback
 ```
 
 
-<a id="org5b8f206"></a>
+<a id="orgd930802"></a>
 
 ## Setting up a multiple stakepool operation
 
@@ -362,7 +357,7 @@ nix-shell --arg faucetAmounts "[ 100000 1234444 34556 ]" \
 ```
 
 
-<a id="org02b377c"></a>
+<a id="org3f92cc3"></a>
 
 ## Nix disadvantages
 
@@ -371,66 +366,8 @@ nix-shell --arg faucetAmounts "[ 100000 1234444 34556 ]" \
 -   **No windows support:** yet, however with Windows Subsystem for Linux you can use it.
 
 
-<a id="org228ca30"></a>
+<a id="org036bc20"></a>
 
 ## Next steps
 
 We are going to look at stakepool delegation with nix
-
-
-<a id="org4083d1b"></a>
-
-# TODO Installing Nix and Shelley Testnet
-
-Go to the \`jormungander-nix\` github repository.
-
-<https://github.com/input-output-hk/jormungandr-nix>
-
-
-<a id="orgdcbae05"></a>
-
-## Easy way
-
-This way is a little hackish but gives us the fastest installation time. Because it configures the IOHK binary cache.
-
-```bash
-curl https://raw.githubusercontent.com/input-output-hk/jormungandr-nix/master/install-nix-wsl.sh | sh
-```
-
-
-<a id="orgeb187ef"></a>
-
-## The standard way
-
-First install Nix
-
-```bash
-curl https://nixos.org/nix/install | sh
-```
-
-and then we would install shelley testnet
-
-```bash
-nix-shell https://github.com/input-output-hk/jormungandr-nix/archive/32ea0bf1c78307f797b6b4587191109a3ec9a319.tar.gz
-```
-
-
-<a id="org2095fdd"></a>
-
-# TODO Setting up a Shelley self node
-
-A self node is as easy as:
-
-```bash
-nix-shell https://github.com/input-output-hk/jormungandr-nix/archive/32ea0bf1c78307f797b6b4587191109a3ec9a319.tar.gz
-```
-
-
-<a id="orgc45aab0"></a>
-
-## TODO Sending money to a new account
-
-You can use the tutorials for linux to:
-
--   [Send from faucet to account](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-money-from-the-faucet-to-an-account-address)
--   [Delegate your stake from a new account](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-from-a-new-account)
