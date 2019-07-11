@@ -1,5 +1,5 @@
 
-Follow the instructions below or watch this video tutorial: [Jormungandr Delegating stake script](https://youtu.be/cr4vTPPE8ps)
+
 
 In this case we are going to use the `create-account-and-delegate.sh` script
 
