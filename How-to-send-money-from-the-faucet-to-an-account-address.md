@@ -91,7 +91,7 @@ Now the transaction was accepted by the node and included into block 49.
 
 ### Checking the receiver account balance 
 
-Let's check the balance of the faucet account
+Let's check the balance of the receiver account
 
 <a id="code-snippet--receiver-account-balance"></a>
 ```bash
@@ -105,7 +105,7 @@ delegation: ~
 value: 1000
 ```
 
-We see that we have the 1,000 tokens we sent.
+We see that we have the 1,000 tokens we sent and that the account is not delegating its stake.
 
 
 ### Checking the faucet account balance 
