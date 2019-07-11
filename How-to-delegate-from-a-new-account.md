@@ -1,8 +1,8 @@
-Follow the instructions below or watch this video tutorial: Jormungandr Delegating stake script
+Follow the instructions below or watch this video tutorial: [Jormungandr - Stake Delegation script](https://youtu.be/cr4vTPPE8ps)
 
-In this case we are going to use the create-account-and-delegate.sh script
+In this case, we are going to use the create-account-and-delegate.sh script
 
-The script is quite complex, so in this section we describe what the scripts does.
+The script is quite complex, so in this section, we describe what the scripts do.
 
 Creating new account
 The start of this script creates a new account with an address.
@@ -90,6 +90,6 @@ In the results you can observe:
 
 Transaction counter is increased to 1
 The delegation Pool ID.
-The balance (value) has decreased in 10 tokens. This is due to the fact that we paid the fee to send the certificate.
+The balance (value) has decreased by 10 tokens. This is due to the fact that we paid the fee to send the certificate.
 
 With this, we end our quick summary on how to delegate stake.
