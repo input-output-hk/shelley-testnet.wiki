@@ -2,7 +2,6 @@
   - [Install from source](How-to-install-from-source)
   - [Start a self node](How-to-start-a-self-node)
   - [Send from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
-  - [How to delegate from a new account - manual](How-to-delegate-from-a-new-account)
   - [How to delegate from a new account using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-using-the-create-account-and-delegate.sh-script)
 - [FAQ](Shelley-Testnet-Support)
 - Weekly Reports
