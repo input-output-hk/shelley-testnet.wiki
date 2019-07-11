@@ -1,3 +1,5 @@
+Follow the instructions below or watch this video tutorial: [Jormungandr - Stake Delegation script](https://youtu.be/cr4vTPPE8ps)
+
 The `create-account-and-delegate.sh` script is automatically generated when you run the `bootstrap` script.
 
 **Notes**: 
