@@ -8,7 +8,7 @@ Please check these links for more details on **Staking and Delegation**:
 1. Create an Account address that will be the Stake Pool Operator/Owner
 2. Generate VRF key pair
 3. Generate KEY key pair
-4. Create the Stake Pool certificate
+4. Create the Stake Pool certificate using above VRF and KEY public keys
 5. Sign the Stake Pool certificate with the Stake Pool Owner private key
 6. Send the signed Stake Pool certificate to the blockchain 
 
@@ -38,7 +38,7 @@ POOL_KES_PK=$(echo ${POOL_KES_SK} | jcli key to-public)
 ```
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
-### 4. Create the Stake Pool certificate
+### 4. Create the Stake Pool certificate using above VRF and KEY public keys
 ```text
 jcli certificate new stake-pool-registration \
     --kes-key ${POOL_KES_PK} \
