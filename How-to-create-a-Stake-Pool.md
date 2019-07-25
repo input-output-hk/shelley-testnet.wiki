@@ -9,7 +9,7 @@ Please check these links for more details on **Staking and Delegation**:
 2. Generate VRF key pair
 3. Generate KEY key pair
 4. Create the Stake Pool certificate
-5. Sign the Stake Pool certificate 
+5. Sign the Stake Pool certificate with the Stake Pool Owner private key
 6. Send the signed Stake Pool certificate to the blockchain 
 
 ### 1. Create an Account address that will be the Stake Pool Operator/Owner
@@ -51,7 +51,7 @@ jcli certificate new stake-pool-registration \
 
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
-### 5. Sign the Stake Pool certificate 
+### 5. Sign the Stake Pool certificate with the Stake Pool Owner private key
 
 **Note**: We need to sign the Stake Pool certificate with the Stake Pool Operator/Owner private key
 
@@ -74,3 +74,4 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 ```text
 bash faucet-send-certificate.sh stake_pool.signcert ${ACCOUNT_SK}
 ```
+**Note**: By providing the `${ACCOUNT_SK}` parameter to `faucet-send-certificate.sh` script we tell the script to use the Account address to pay for the transaction fee.
