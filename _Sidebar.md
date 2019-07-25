@@ -9,3 +9,5 @@
 - Weekly Reports
   - [28 june 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-one-w-e-28th-june-2019/24881)
   - [05 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-two-w-e-5th-july-2019/25033)
+  - [12 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-three-w-e-12th-july-2019/25195)
+  - [19 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-four-w-e-19th-july-2019/25346)
