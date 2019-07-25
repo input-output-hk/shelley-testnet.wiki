@@ -4,6 +4,7 @@
   - [Send funds from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
   - [How to delegate from a new account using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-using-the-create-account-and-delegate.sh-script)
   - [How to create a Stake Pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
+  - [How to send a Certificate to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
 - [FAQ](Shelley-Testnet-Support)
 - Weekly Reports
   - [28 june 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-one-w-e-28th-june-2019/24881)
