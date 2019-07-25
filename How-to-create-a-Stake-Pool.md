@@ -74,4 +74,4 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 ```text
 bash faucet-send-certificate.sh stake_pool.signcert ${ACCOUNT_SK}
 ```
-**Note**: By providing the `${ACCOUNT_SK}` parameter to `faucet-send-certificate.sh` script we tell the script to use the Account address to pay for the transaction fee.
+**Note**: By providing the `${ACCOUNT_SK}` parameter to `faucet-send-certificate.sh` we tell the script to use the Account address to pay for the transaction fee (somebody should pay for the transaction fee).
