@@ -15,7 +15,8 @@ faucet-send-certificate.sh <CERTIFICATE-PATH> [ACCOUNT-SOURCE-SK]
 - ACCOUNT-SOURCE-SK - this parameter is optional; if it is provided, the Account with the specified private key will pay for the transaction fee, otherwise, the fee will be paid by the Faucet.
 
 ### Scenario prerequisites:
-1. You already have a signed certificate (Stake Pool creation or Account delegation); 
+1. You already started the node (that is up and running)
+2. You already have a signed certificate (Stake Pool creation or Account delegation); 
 
 ### Scenario workflow
 1. Create transaction
