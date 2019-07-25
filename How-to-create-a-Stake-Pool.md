@@ -72,6 +72,27 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 
 ### 6. Send the signed Stake Pool certificate to the blockchain 
 ```text
-bash faucet-send-certificate.sh stake_pool.signcert ${ACCOUNT_SK}
+bash faucet-send-certificate.sh stake_pool.signcert
 ```
-**Note**: By providing the `${ACCOUNT_SK}` parameter to `faucet-send-certificate.sh` we tell the script to use the Account address to pay for the transaction fee (somebody should pay for the transaction fee).
+**Notes**: 
+1. By providing not providing any parameter to `faucet-send-certificate.sh` we tell the script to use the Faucet address to pay for the transaction fee (somebody should pay for the transaction fee).
+2. In order for the transaction to be included in the blockchain, you need to wait for 1 new block to be created.
+```text
+$ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
+---
+- fragment_id: 98cba12bf70003a8944fd2f115e18b6c7400704fff66dc293546e2218769fa5f
+  last_updated_at: "2019-07-25T08:27:32.026967200+00:00"
+  received_at: "2019-07-25T08:27:13.324910100+00:00"
+  received_from: Rest
+  status:
+    InABlock:
+      date: "0.375"
+```
+
+**### Final notes**:
+1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
+2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script 
+```text
+bash bootstrap -g -s 2 -e 50
+```
+
