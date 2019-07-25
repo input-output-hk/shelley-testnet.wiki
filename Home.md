@@ -1,6 +1,6 @@
 Welcome to the shelley-testnet wiki!
 
-In this space we will publish documentation about the most recent developments.
+In this space, we will publish documentation about the most recent developments.
 
 ## How to guides
 
@@ -8,7 +8,7 @@ In this space we will publish documentation about the most recent developments.
   - [Install from source](How-to-install-from-source)
   - [Start a self node](How-to-start-a-self-node)
   - [Send from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
-  - [How to delegate from a new account](How-to-delegate-from-a-new-account)
+  - [How to delegate using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-using-the-create-account-and-delegate.sh-script)
   - [How to create a Stake Pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
   - [How to send a Certificate to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
 
