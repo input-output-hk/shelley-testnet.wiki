@@ -91,8 +91,5 @@ $ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
 
 **### Final notes**:
 1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
-2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script 
-```text
-bash bootstrap -g -s 2 -e 50
-```
+2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script `bash bootstrap -g -s 2 -e 50`
 
