@@ -9,6 +9,9 @@ In this space we will publish documentation about the most recent developments.
   - [Start a self node](How-to-start-a-self-node)
   - [Send from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
   - [How to delegate from a new account](How-to-delegate-from-a-new-account)
+  - [How to create a Stake Pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
+  - [How to send a Certificate to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
+
 - [FAQ](Shelley-Testnet-Support)
 
 ## Video tutorials to install the self node 
