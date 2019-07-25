@@ -3,6 +3,10 @@ Please check these links for more details on **Staking and Delegation**:
 * [Staking concepts](https://input-output-hk.github.io/jormungandr/concepts/stake.html)
 * [Cardano Stake Pool FAQ](https://staking.cardano.org/faq/)
 
+### Scenario prerequisites:
+1. execute bootstrap script - `bash bootstrap -g -s 2 -e 50`
+2. start the node 
+
 ### In order to create a Stake Pool you need to follow the below steps:
 
 1. Create an Account address that will be the Stake Pool Operator/Owner
