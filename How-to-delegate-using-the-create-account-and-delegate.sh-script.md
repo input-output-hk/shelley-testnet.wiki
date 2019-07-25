@@ -4,7 +4,7 @@ The `create-account-and-delegate.sh` script is automatically generated when you 
 
 **Notes**: 
 
-1. Make sure to have `create-account-and-delegate.shtempl` and `faucet-send-money.shtempl` files in the same location with the bootstrap file when executing the bootstrap. 
+1. Make sure to have `create-account-and-delegate.shtempl`, `faucet-send-certificate.shtempl` and `faucet-send-money.shtempl` files in the same location with the bootstrap file when executing the bootstrap. 
 2. Make sure to use the latest version of all 3 scripts.
 
 ## Scenario workflow 
