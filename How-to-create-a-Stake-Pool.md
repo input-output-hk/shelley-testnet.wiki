@@ -81,6 +81,7 @@ bash faucet-send-certificate.sh stake_pool.signcert
 **Notes**: 
 1. By providing not providing any parameter to `faucet-send-certificate.sh` we tell the script to use the Faucet address to pay for the transaction fee (somebody should pay for the transaction fee).
 2. In order for the transaction to be included in the blockchain, you need to wait for 1 new block to be created.
+3. More details about the `faucet-send-certificate.sh` can be found [here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
 ```text
 $ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
 ---
