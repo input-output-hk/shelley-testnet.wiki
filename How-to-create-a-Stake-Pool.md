@@ -35,7 +35,7 @@ POOL_VRF_PK=$(echo ${POOL_VRF_SK} | jcli key to-public)
 ```
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
-### 3. Generate the KEY key pair
+### 3. Generate the KES key pair
 ```text
 POOL_KES_SK=$(jcli key generate --type=SumEd25519_12)
 POOL_KES_PK=$(echo ${POOL_KES_SK} | jcli key to-public)
@@ -79,7 +79,7 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 bash faucet-send-certificate.sh stake_pool.signcert
 ```
 **Notes**: 
-1. By providing not providing any parameter to `faucet-send-certificate.sh` we tell the script to use the Faucet address to pay for the transaction fee (somebody should pay for the transaction fee).
+1. By not providing any parameter to `faucet-send-certificate.sh` we tell the script to use the Faucet address to pay for the transaction fee (somebody should pay for the transaction fee).
 2. In order for the transaction to be included in the blockchain, you need to wait for 1 new block to be created.
 3. More details about the `faucet-send-certificate.sh` can be found [here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
 ```text
