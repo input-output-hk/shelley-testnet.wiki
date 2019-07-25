@@ -28,10 +28,14 @@ More details [here](https://input-output-hk.github.io/jormungandr/jcli/address.h
 - ACCOUNT_PK = the public key of the Account.
 - ACCOUNT_ADDR = the address of the Account.
 
+**Note**: check the Address was correctly created: `echo ACCOUNT_ADDR: ${ACCOUNT_ADDR}`
+
 ### 2. Generate the VRF key pair
 ```text
 POOL_VRF_SK=$(jcli key generate --type=Curve25519_2HashDH)
 POOL_VRF_PK=$(echo ${POOL_VRF_SK} | jcli key to-public)
+
+echo POOL_VRF_PK: ${POOL_VRF_PK}
 ```
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
@@ -39,6 +43,8 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 ```text
 POOL_KES_SK=$(jcli key generate --type=SumEd25519_12)
 POOL_KES_PK=$(echo ${POOL_KES_SK} | jcli key to-public)
+
+echo POOL_KES_PK: ${POOL_KES_PK}
 ```
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
@@ -48,6 +54,8 @@ jcli certificate new stake-pool-registration \
     --kes-key ${POOL_KES_PK} \
     --vrf-key ${POOL_VRF_PK} \
     --serial 1010101010 > stake_pool.cert
+
+cat stake_pool.cert
 ```
 **Notes**: 
 1. The certificate is what will be sent to the blockchain in order to register yourself, to the other participants of the blockchain, as a stake pool.
@@ -64,12 +72,14 @@ STAKE_KEY=${ACCOUNT_SK}
 echo ${STAKE_KEY} > stake_key.sk
 
 cat stake_pool.cert | jcli certificate sign stake_key.sk > stake_pool.signcert
+
+cat stake_pool.signcert
 ```
 **Notes**: 
 1. The above command will create a file named **stake_pool.signcert** that would contain the signed certificate.
 2. Now you can retrieve your Stake Pool ID (NodeId)
 ```text
-$ cat stake_pool.cert | jcli certificate get-stake-pool-id | tee stake_pool.id
+cat stake_pool.cert | jcli certificate get-stake-pool-id | tee stake_pool.id
 d1199cfd9a2263b03e39aafd3a78cf26d02cc785ea9a5b6d70f346087fdd5217
 ```
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
