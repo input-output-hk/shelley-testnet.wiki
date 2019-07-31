@@ -2,6 +2,12 @@ Welcome to the shelley-testnet wiki!
 
 In this space, we will publish documentation about the most recent developments.
 
+## Weekly Updates in the Cardano Forum
+https://forum.cardano.org/search?q=%22rollout%20rollup%22%20%20category%3A13%20order%3Alatest
+
+## Release Notes
+https://github.com/input-output-hk/jormungandr/releases
+
 ## How to guides
 
 - How To
