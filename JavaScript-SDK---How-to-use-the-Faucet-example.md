@@ -50,7 +50,7 @@ Add below lines inside the `.env` file and save it.
 * PORT: 8300
 * LOVELACES_TO_GIVE: 300
 
-https://user-images.githubusercontent.com/29144964/63147837-081e8500-c008-11e9-938f-4c65cc1daf53.jpg
+![](https://user-images.githubusercontent.com/29144964/63147837-081e8500-c008-11e9-938f-4c65cc1daf53.jpg)
 
 #### 2.4 Start the server
 * remain inside `\js-chain-libs\examples\faucet` folder and execute: `npm run server`
