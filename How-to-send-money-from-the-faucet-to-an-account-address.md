@@ -1,13 +1,18 @@
 
 Follow the instructions below or watch this video tutorial: [Jormungandr send transactions](https://youtu.be/6YFoitp-hsw)
 
-On this tutorial we are going to go beyond simply setting up a node to actually transfer tokens from one account (the faucet) to another.
-The faucet was created by the `bootstrap` script, and configured in the `genesis.yaml` file.
+On this tutorial, we are going to go beyond simply setting up a node to actually transfer tokens from one account (the faucet) to another.
+The faucet was created by the `bootstrap` script and configured in the `genesis.yaml` file.
 Now we are going to create a different account by ourselves and transfer funds to it.
 
-It's important to note that there are two ways to do this by: account address and by UTXO.
-In this tutorial we cover the first one.
+It's important to note that there are two ways to do this by account address and by UTXO.
+In this tutorial, we cover the first one.
 
+**Notes**:
+
+1. Make sure to have `faucet-send-certificate.shtempl`, `faucet-send-money.shtempl` and `create-account-and-delegate.shtempl` files in the same location with the `bootstrap` file when executing the bootstrap. These 3 templates will create 3 .sh scripts when the bootstrap script is executed (`faucet-send-certificate.sh`, `faucet-send-money.sh` and `create-account-and-delegate.sh`).
+2. Make sure to use the latest version of all 3 scripts.
+3. On Windows, you can execute the `bootstrap` script using `Git Bash` --> `bash bootstrap -b`
 
 ## Creating a receiver account 
 
@@ -121,8 +126,8 @@ delegation: 935e3de07b841d0ad3d854de88bad3d956299017a96be3fc32f7a1b404ffbe92
 value: 999998990
 ```
 
-Notice how the transaction `counter` has incremented and that there are less tokens than expected. It is because we withdraw 1,000 tokens plus 10 tokens to pay the transaction fee.
+Notice how the transaction `counter` has incremented and that there are fewer tokens than expected. It is because we withdraw 1,000 tokens plus 10 tokens to pay the transaction fee.
 
-The transaction fee, was configured inside the `genesis.yaml` file in `linear_fees`.
+The transaction fee was configured inside the `genesis.yaml` file in `linear_fees`.
 
-The above steps concludes the basic usage of the self node.
+The above steps conclude the basic usage of the self node.
