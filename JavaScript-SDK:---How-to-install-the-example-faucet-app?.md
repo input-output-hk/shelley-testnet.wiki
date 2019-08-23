@@ -10,6 +10,10 @@ More details about the Faucet example can be found [here](https://github.com/inp
 4. Use the Post endponint provided by the Faucet in order to send funds from Faucet to the newly created Account 
 5. Check the results
 
+### 0. Prerequisites
+Before starting make sure you have `Jormungandr version >= 0.3.3`,
+If not you can follow the [How to install from source](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-install-from-source) tutorial.
+
 ### 1. Start the jormungandr node
 
 Start the jormungandr node. More details - [How to start a self node](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-start-a-self-node).
