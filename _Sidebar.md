@@ -6,8 +6,4 @@
   - [How to create a Stake Pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
   - [How to send a Certificate to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
 - [FAQ](Shelley-Testnet-Support)
-- Weekly Reports
-  - [28 june 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-one-w-e-28th-june-2019/24881)
-  - [05 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-two-w-e-5th-july-2019/25033)
-  - [12 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-three-w-e-12th-july-2019/25195)
-  - [19 july 2019](https://forum.cardano.org/t/shelley-testnet-your-weekly-rollout-rollup-week-four-w-e-19th-july-2019/25346)
+- [Weekly Rollout Reports](https://forum.cardano.org/search?q=Shelley%20Testnet%3A%20Your%20weekly%20rollout%20rollup%20category%3A13%20order%3Alatest)
