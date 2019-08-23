@@ -226,6 +226,7 @@ nix-shell $URL_OF_CONFIGURATION
     Let's add IOHK binary cache to the configuration:
 
     ```bash
+    sudo mkdir -p /etc/nix/
     sudo tee <<EOF /etc/nix/nix.conf
     substituters = https://cache.nixos.org https://hydra.iohk.io
     trusted-substituters =
