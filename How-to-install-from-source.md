@@ -9,6 +9,9 @@ First you need to have configured [rustup](https://www.rust-lang.org/tools/insta
 
 <a id="code-snippet--installation-process"></a>
 ```bash
+# check dependencies are installed
+sudo apt install -y build-essential libssl-dev
+
 #Create a directory to store our experiments
 mkdir -p ~/jor-test
 cd ~/jor-test
