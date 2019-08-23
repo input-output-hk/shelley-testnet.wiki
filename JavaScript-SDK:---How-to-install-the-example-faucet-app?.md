@@ -1,6 +1,12 @@
+
 This is only an example of an application developed using the new JavaScript SDK. The scope of the JavaScript SDK is to allow anyone to create new apps so it is intended only to advanced users.
 
 More details about the Faucet example can be found [here](https://github.com/input-output-hk/js-chain-libs/tree/master/examples/faucet).
+
+You can follow this tutorial in video
+
+[![](http://img.youtube.com/vi/VBXt3XdPPe8/0.jpg)](http://www.youtube.com/watch?v=VBXt3XdPPe8 "Javascript SDK for Jormungandr (rust self node)")
+
 
 ### Scenario (for using the Faucet app):
 
