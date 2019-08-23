@@ -249,7 +249,7 @@ nix-shell $URL_OF_CONFIGURATION
           --arg numberOfStakePools 2 \
           --argstr logger_output gelf \
           --argstr storage "/tmp/jormungandr-storage" \
-          https://github.com/input-output-hk/jormungandr-nix/archive/32ea0bf1c78307f797b6b4587191109a3ec9a319.tar.gz
+          https://github.com/input-output-hk/jormungandr-nix/archive/master.tar.gz
     ```
 
     Observe that the **shell prompt** is different.
@@ -266,12 +266,6 @@ nix-shell $URL_OF_CONFIGURATION
     On a **new window** we will have the server running:
 
     ```bash
-    nix-shell --arg faucetAmounts "[ 100000 1234444 34556 ]" \
-          --arg numberOfStakePools 2 \
-          --argstr logger_output gelf \
-          --argstr storage "/tmp/jormungandr-storage" \
-          https://github.com/input-output-hk/jormungandr-nix/archive/32ea0bf1c78307f797b6b4587191109a3ec9a319.tar.gz
-
     run-jormungandr
     ```
 
