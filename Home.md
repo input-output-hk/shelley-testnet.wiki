@@ -23,6 +23,7 @@ With jormungandr 0.3.3 we are also launching a new library for javascript develo
   - [How to delegate using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-using-the-create-account-and-delegate.sh-script)
   - [How to create a Stake Pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
   - [How to send a Certificate to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
+  - [How to install the Javascript SDK](https://github.com/input-output-hk/shelley-testnet/wiki/JavaScript-SDK:---How-to-install-the-example-faucet-app%3F)
 
 - [FAQ](Shelley-Testnet-Support)
 
