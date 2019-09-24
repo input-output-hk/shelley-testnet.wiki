@@ -86,7 +86,7 @@ storage: /tmp/jormungandr
 
 
 1. Decompress the file:
-`unzip jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip`
+`expand-archive jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip`
 
 
 1. Then you can list the files:
