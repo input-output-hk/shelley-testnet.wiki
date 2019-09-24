@@ -19,6 +19,8 @@ Please submit your questions and problems installing in [zendesk](https://iohk.z
 
 1. Select the jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz 
 
+![img](./images/v05_releases.png)
+
 
 1. Open Terminal to write commands  
 `Control + Option + Shift + T`
@@ -30,6 +32,8 @@ Please submit your questions and problems installing in [zendesk](https://iohk.z
 
 1. Then you can list the files:
 `ls -lrt`
+
+![img](./images/v05_linux_list_files.png)
 
 1. Then download the configuration file from: node-config.yaml
 ```yaml
@@ -65,6 +69,8 @@ storage: /tmp/jormungandr
 ```
 
 1. Once you start the node it will look like this:
+
+![img](./images/v05_starting_node.png)
 
 1. End 
 
