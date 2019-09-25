@@ -106,9 +106,55 @@ jormungandr --config node-config.yaml
 Now that you have successfully connected your node to the testnet you will want to use it. 
 Although this information is correct, it will need to be specified for the jormungandr networking.
 
-* [Generate an address to receive tokens from the faucet](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-money-from-the-faucet-to-an-account-address#creating-a-receiver-account)
 * [Request tokens from faucet](https://testnet.iohkdev.io/cardano/shelley/faucet/)
 * [How to delegate to a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
+
+## Generate addresses
+Now we are going to create an address that will receive funds from the faucet
+
+<a id="code-snippet--creating-receiver-account"></a>
+```bash
+jcli key generate --type=Ed25519Extended > receiver_secret.key
+cat receiver_secret.key | jcli key to-public > receiver_public.key
+jcli address account --testing $(cat receiver_public.key) | tee receiver_account.txt
+```
+
+```text
+ta1s5gpyg7tnvzjyq0t46xehcu5h2k2rwkjmgladja9ahlljygz0azcwvd45x2
+```
+
+with the receiver address, we can now receive and send tokens.
+
+## Request tokens from the faucet
+Now that you have 
+1. Go to the faucet page: https://testnet.iohkdev.io/cardano/shelley/faucet/
+1. Type the address you generated before
+
+## Checking the receiver address balance 
+
+Let's check the balance of the receiver account
+
+<a id="code-snippet--receiver-account-balance"></a>
+```bash
+jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:8443/api
+```
+
+```text
+---
+counter: 0
+delegation: ~
+value: 1000
+```
+
+We see that we have the 1,000 tokens we sent and that the account is not delegating its stake.
+
+## Transfer tokens between addresses
+Obviously one of the first things you want to do with a blockchain is to send and receive tokens.
+
+So create another address, or ask a friend for their address in the cardano forum and exchange tokens between each other.
+
+
+
 
 ### For stakepool operators
 * [How to create stakepool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
