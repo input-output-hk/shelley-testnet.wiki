@@ -144,7 +144,7 @@ We see that we have the 1,000 tokens we sent and that the account is not delegat
 ## Transfer tokens between addresses
 Obviously one of the first things you want to do with a blockchain is to send and receive tokens.
 
-So create another address, or ask a friend for their address in the cardano forum and exchange tokens between each other.
+So create another address, or ask a friend for their address, and exchange tokens between each other.
 
 `TODO`
 
@@ -172,57 +172,14 @@ value: 1000
 As we know a stake pool agregates the stake (not the coins) of several individuals participating in the network.
 
 Creating a stake pool is as simple as:
-* creating a certificate, where you claim you are stake pool. 
+* creating a certificate, where you claim you are a stake pool. 
 * Registering it on the blockchain
-* Gettting others to delegate their stake to you.
+* Getting others to delegate their stake to you.
 * Make sure your node is running when it's your turn to validate a block.
 
-### How to create a stake pool certificate?
-1. Create a new Account to be used as stake pool owner
-```bash
-ACCOUNT_SK=$(jcli key generate --type=ed25519extended)
-ACCOUNT_PK=$(echo ${ACCOUNT_SK} | jcli key to-public)
-ACCOUNT_ADDR=$(jcli address account ${ACCOUNT_PK} --testing)
-```
-1. Create VRF keys
-```bash
-POOL_VRF_SK=$(jcli key generate --type=Curve25519_2HashDH)
-POOL_VRF_PK=$(echo ${POOL_VRF_SK} | jcli key to-public)
-echo POOL_VRF_SK: ${POOL_VRF_SK}
-echo POOL_VRF_PK: ${POOL_VRF_PK}
-```
+Follow the tutorial: [How to create a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool) 
 
-1. Create KES keys
-```bash
-POOL_KES_SK=$(jcli key generate --type=SumEd25519_12)
-POOL_KES_PK=$(echo ${POOL_KES_SK} | jcli key to-public)
-echo POOL_KES_SK: ${POOL_KES_SK}
-echo POOL_KES_PK: ${POOL_KES_PK}
-```
-
-1. Create the Stake Pool certificate using above VRF and KEY public keys
-```bash
-jcli certificate new stake-pool-registration --kes-key ${POOL_KES_PK} --vrf-key ${POOL_VRF_PK} --serial 1010101010 --start-validity 0 --management-threshold 1 > stake_pool.cert
-```
-
-1. Sign the Stake Pool certificate with the Stake Pool Owner private key
-```bash
-STAKE_KEY=${ACCOUNT_SK}
-echo ${STAKE_KEY} > stake_key.sk
-cat stake_pool.cert | jcli certificate sign stake_key.sk > stake_pool.signcert
-cat stake_pool.signcert
-```
-
-
-### Register the stake pool on the blockchain
-1. Send the signed Stake Pool certificate to the blockchain
-```bash
-bash faucet-send-certificate.sh stake_pool.signcert
-```
-
-1. wait for at least 1 new block to be created
-
-### Communicate your certificate
+### Share your certificate
 `todo`
 
 ### Setup your node to be available on the network
