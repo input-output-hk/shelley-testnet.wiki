@@ -106,7 +106,9 @@ jormungandr --config node-config.yaml
 Now that you have successfully connected your node to the testnet you will want to use it. 
 Although this information is correct, it will need to be specified for the jormungandr networking.
 
-* [Generate an account to receive tokens from the faucet](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-money-from-the-faucet-to-an-account-address#creating-a-receiver-account)
+* [Generate an address to receive tokens from the faucet](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-money-from-the-faucet-to-an-account-address#creating-a-receiver-account)
 * [Request tokens from faucet](https://testnet.iohkdev.io/cardano/shelley/faucet/)
-* [How to create stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
 * [How to delegate to a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
+
+### For stakepool operators
+* [How to create stakepool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
