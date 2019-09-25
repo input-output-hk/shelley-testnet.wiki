@@ -101,7 +101,7 @@ jormungandr --config node-config.yaml
 Now that you have successfully connected your node to the testnet you will want to use it. 
 Although this information is correct, it will need to be specified for the jormungandr networking.
 
-## Generate addresses
+## Generate an address (to receive funds)
 Now we are going to create an address that will receive funds from the faucet
 
 <a id="code-snippet--creating-receiver-account"></a>
@@ -118,12 +118,13 @@ ta1s5gpyg7tnvzjyq0t46xehcu5h2k2rwkjmgladja9ahlljygz0azcwvd45x2
 with the receiver address, we can now receive and send tokens.
 
 ## Request tokens from the faucet
-Now that you have 
+Now that you have an address
 1. Go to the faucet page: https://testnet.iohkdev.io/cardano/shelley/faucet/
 1. Type the address you generated before
 
-## Checking the receiver address balance 
+> A faucet is an account that is used to disperse tokens so that the community can use them in the testnet.
 
+## Checking the address balance 
 Let's check the balance of the receiver account
 
 <a id="code-snippet--receiver-account-balance"></a>
@@ -148,10 +149,46 @@ So create another address, or ask a friend for their address in the cardano foru
 `TODO`
 
 ## Delegate your stake
-Now that you have seen your addresses are able to send and receive tokens
+Now that you have seen your addresses are able to send and receive tokens. You can delegate your stake (not your tokens) to a stake pool.
 
 `TODO`
 
+## Check that your stake is delegated
+The same way that you check your balance, you can see where your stake is delegated.
+So use the same instructions and verify that the delegate parameter is
 
-### For stakepool operators
+```bash
+jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:8443/api
+```
+
+```yaml
+---
+counter: 0
+delegation: ~ # Here you should see the address of the stake pool
+value: 1000
+```
+
+## Setting a stake pool operator
+As we know a stake pool agregates the stake (not the coins) of several individuals participating in the network.
+
+Creating a stake pool is as simple as:
+* creating a certificate, where you claim you are stake pool. 
+* Registering it on the blockchain
+* Gettting others to delegate their stake to you.
+* Make sure your node is running when it's your turn to validate a block.
+
+### How to create a stake pool certificate?
+`todo`
+
+### Register the stake pool on the blockchain
+`todo`
+
+### Communicate your certificate
+`todo`
+
+### Setup your node to be available on the network
+`todo`
+
+
+
 * [How to create stakepool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
