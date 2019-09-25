@@ -1,6 +1,6 @@
 # DRAFT: This information will change on the rollout
 
-As you know the Shelley Testnet is where we are testing the functionalities that will go in the future to the Cardano Blockchain. Our latest release is Jormungandr Version 5.0. Which is a big release because it’s the first version the Jormungandr Testnode that can connect to other computers in the network. So it breaks the limits of the “self-node” or the “blockchain in a box” concepts that we were using up to this moment.
+As you know the Shelley Testnet is where we are testing the functionality that will go in the future to the Cardano Blockchain. Our latest release is Jormungandr Version 5.0. Which is a big release because it’s the first version the Jormungandr Testnode that can connect to other computers in the network. So it breaks the limits of the “self-node” or the “blockchain in a box” concepts that we were using up to this moment.
 
 In order to have a successful release of this version we require the help of everyone in the company to test the capacity of our testnet and help us clarify the installation instructions.
 
@@ -9,7 +9,8 @@ So if you could please follow these instructions and let us know if you were suc
 If you have problems with the installation instructions or any part of this process please report it in
 
 ## How to report problems / ask questions?
-Please submit your questions and problems installing in [zendesk](https://iohk.zendesk.com/hc/en-us/requests/new).
+Please submit your questions and problems installing in [shelley-testnet] github repository (https://github.com/input-output-hk/shelley-testnet/issues).
+
 
 ## How to install Jormungandr Networking in Linux / Mac ?
 
@@ -105,9 +106,6 @@ jormungandr --config node-config.yaml
 
 Now that you have successfully connected your node to the testnet you will want to use it. 
 Although this information is correct, it will need to be specified for the jormungandr networking.
-
-* [Request tokens from faucet](https://testnet.iohkdev.io/cardano/shelley/faucet/)
-* [How to delegate to a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
 
 ## Generate addresses
 Now we are going to create an address that will receive funds from the faucet
