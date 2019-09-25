@@ -15,10 +15,7 @@ Please submit your questions related to documentation and technical problems to 
 ## How to install Jormungandr Networking in Linux / Mac ?
 
 1. Download version 0.5 of jormungandr.
-[https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/)
-
-
-1. Select the jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz 
+[https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz* 
 
 ![img](./images/v05_releases.png)
 
