@@ -19,21 +19,14 @@ Please submit your questions related to documentation and technical problems to 
 
 ![img](./images/v05_releases.png)
 
-
-1. Open Terminal to write commands  
-`Control + Option + Shift + T`
-
-
-1. Decompress the file:
-`tar -xzvf  jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz `
-
+1. Extract the files, either use the terminal or double click `
 
 1. Then you can list the files:
 `ls -lrt`
-
 ![img](./images/v05_linux_list_files.png)
 
-1. Then download the configuration file from: node-config.yaml
+1. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
+ 
 ```yaml
 --- 
 log: 
@@ -59,7 +52,7 @@ rest:
 storage: /tmp/jormungandr
 ```
 
-1. Now you can execute the node
+1. In terminal, go to the directory where you extracted you can execute the node
 ```bash
 ./jormungandr --config ./node-config.yaml \
 --genesis-block-hash 1f077794039a53309576b35dcd1121375d548db0aeb0b3770a7956cba1a44201 \
