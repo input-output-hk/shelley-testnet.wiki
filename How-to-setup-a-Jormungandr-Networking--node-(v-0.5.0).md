@@ -151,7 +151,22 @@ So create another address, or ask a friend for their address, and exchange token
 ## Delegate your stake
 Now that you have seen your addresses are able to send and receive tokens. You can delegate your stake (not your tokens) to a stake pool.
 
-`TODO`
+```bash
+    ACCOUNT_SK=$(cat receiver_secret.key) 
+    STAKE_POOL_ID= # <--- get this from an stake pool operator
+    
+    ACCOUNT_PK=$(echo ${ACCOUNT_SK} | jcli key to-public)
+    ACCOUNT_ADDR=$(jcli address account --testing $ACCOUNT_PK)
+
+    SK_TMP=stake_key.sk.${ACCOUNT_ADDR}
+
+    echo ${ACCOUNT_SK} > ${SK_TMP}
+    jcli certificate new stake-delegation ${STAKE_POOL_ID} ${ACCOUNT_PK} | \
+         jcli certificate sign ${SK_TMP}
+    rm ${SK_TMP}
+
+    ./jcli certificate new stake-delegation ${STAKE_POOL_ID} ${ACCOUNT_PK} | jcli certificate sign ${SK_TMP}
+```
 
 ## Check that your stake is delegated
 The same way that you check your balance, you can see where your stake is delegated.
