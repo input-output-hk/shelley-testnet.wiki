@@ -178,10 +178,49 @@ Creating a stake pool is as simple as:
 * Make sure your node is running when it's your turn to validate a block.
 
 ### How to create a stake pool certificate?
-`todo`
+1. Create a new Account to be used as stake pool owner
+```bash
+ACCOUNT_SK=$(jcli key generate --type=ed25519extended)
+ACCOUNT_PK=$(echo ${ACCOUNT_SK} | jcli key to-public)
+ACCOUNT_ADDR=$(jcli address account ${ACCOUNT_PK} --testing)
+```
+1. Create VRF keys
+```bash
+POOL_VRF_SK=$(jcli key generate --type=Curve25519_2HashDH)
+POOL_VRF_PK=$(echo ${POOL_VRF_SK} | jcli key to-public)
+echo POOL_VRF_SK: ${POOL_VRF_SK}
+echo POOL_VRF_PK: ${POOL_VRF_PK}
+```
+
+1. Create KES keys
+```bash
+POOL_KES_SK=$(jcli key generate --type=SumEd25519_12)
+POOL_KES_PK=$(echo ${POOL_KES_SK} | jcli key to-public)
+echo POOL_KES_SK: ${POOL_KES_SK}
+echo POOL_KES_PK: ${POOL_KES_PK}
+```
+
+1. Create the Stake Pool certificate using above VRF and KEY public keys
+```bash
+jcli certificate new stake-pool-registration --kes-key ${POOL_KES_PK} --vrf-key ${POOL_VRF_PK} --serial 1010101010 --start-validity 0 --management-threshold 1 > stake_pool.cert
+```
+
+1. Sign the Stake Pool certificate with the Stake Pool Owner private key
+```bash
+STAKE_KEY=${ACCOUNT_SK}
+echo ${STAKE_KEY} > stake_key.sk
+cat stake_pool.cert | jcli certificate sign stake_key.sk > stake_pool.signcert
+cat stake_pool.signcert
+```
+
 
 ### Register the stake pool on the blockchain
-`todo`
+1. Send the signed Stake Pool certificate to the blockchain
+```bash
+bash faucet-send-certificate.sh stake_pool.signcert
+```
+
+1. wait for at least 1 new block to be created
 
 ### Communicate your certificate
 `todo`
