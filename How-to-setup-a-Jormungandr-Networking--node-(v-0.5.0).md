@@ -145,7 +145,12 @@ Obviously one of the first things you want to do with a blockchain is to send an
 
 So create another address, or ask a friend for their address in the cardano forum and exchange tokens between each other.
 
+`TODO`
 
+## Delegate your stake
+Now that you have seen your addresses are able to send and receive tokens
+
+`TODO`
 
 
 ### For stakepool operators
