@@ -9,7 +9,7 @@ So if you could please follow these instructions and let us know if you were suc
 If you have problems with the installation instructions or any part of this process please report it in
 
 ## How to report problems / ask questions?
-Please submit your questions and problems installing in [shelley-testnet] github repository (https://github.com/input-output-hk/shelley-testnet/issues).
+Please submit your questions related to documentation and technical problems to github [shelley-testnet](https://github.com/input-output-hk/shelley-testnet/issues).
 
 
 ## How to install Jormungandr Networking in Linux / Mac ?
