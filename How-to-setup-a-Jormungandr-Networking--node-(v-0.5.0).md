@@ -12,7 +12,11 @@ If you have problems with the installation instructions or any part of this proc
 Please submit your questions related to documentation and technical problems to github [shelley-testnet](https://github.com/input-output-hk/shelley-testnet/issues).
 
 
-## How to install Jormungandr Networking in Linux / Mac ?
+## Installation instructions
+* for linux and mac
+* for windows
+
+### How to install Jormungandr Networking in Linux / Mac ?
 
 1. Download version 0.5 of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz* 
@@ -65,7 +69,7 @@ storage: /tmp/jormungandr
 
 1. End 
 
-## How to Install Jormungandr on Windows?
+### How to Install Jormungandr on Windows?
 
 1. Download version 0.5 of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/)
