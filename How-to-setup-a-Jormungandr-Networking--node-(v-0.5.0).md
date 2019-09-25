@@ -153,7 +153,7 @@ Now that you have seen your addresses are able to send and receive tokens. You c
 
 ```bash
     ACCOUNT_SK=$(cat receiver_secret.key) 
-    STAKE_POOL_ID= # <--- get this from an stake pool operator
+    STAKE_POOL_ID= $(cat stake_pool.id) <--- get this from an stake pool operator
     
     ACCOUNT_PK=$(echo ${ACCOUNT_SK} | jcli key to-public)
     ACCOUNT_ADDR=$(jcli address account --testing $ACCOUNT_PK)
@@ -185,6 +185,7 @@ value: 1000
 
 ## Setting a stake pool operator
 As we know a stake pool agregates the stake (not the coins) of several individuals participating in the network.
+A stake pool operator is highly technical job, that systems administration skills so read the following summaries under that assumption.
 
 Creating a stake pool is as simple as:
 * creating a certificate, where you claim you are a stake pool. 
@@ -194,12 +195,20 @@ Creating a stake pool is as simple as:
 
 Follow the tutorial: [How to create a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool) 
 
-### Share your certificate
-`todo`
+### Share your stake pool id.
+Once you have created the stake pool. You will have a `stake_pool.id` file.
+you can share that file with people who are part of the testnet 
+and they can use it to delegate stake to you.
+
+They just need to follow the instruction in the section *Delegate your stake*.
 
 ### Setup your node to be available on the network
-`todo`
+Finally as a stake pool operator you need to make sure your node (i.e. your server) is discoverable by the network.
+That is done by changing the parameter `public_adress` in the config.yaml file in your node.
+Your server must be discoverable from the public internet.
+This could be achieved several ways:
 
+* You could setup your node in colocation facility
+* You could use a virtual server in a cloud provider
+* You could use a computer in your home, if you setup port forwarding in your home router.
 
-
-* [How to create stakepool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
