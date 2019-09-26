@@ -53,7 +53,7 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 jcli certificate new stake-pool-registration \
     --kes-key ${POOL_KES_PK} \
     --vrf-key ${POOL_VRF_PK} \
-    ----owner ${ACCOUNT_PK} \
+    --owner ${ACCOUNT_PK} \
     --start-validity 0  \
     --management-threshold 1 \
     --serial 1010101010 > stake_pool.cert
