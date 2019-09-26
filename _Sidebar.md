@@ -1,4 +1,6 @@
-- How To
+- Networking (How Tos)
+  - [Install a networking node](How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0))
+- Self-Node (How Tos)
   - [Install from source](How-to-install-from-source)
   - [Start a self node](How-to-start-a-self-node)
   - [Send funds from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
