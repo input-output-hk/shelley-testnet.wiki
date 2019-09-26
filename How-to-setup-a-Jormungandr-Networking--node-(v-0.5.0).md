@@ -1,5 +1,3 @@
-# DRAFT: This information will change on the rollout
-
 As you know the Shelley Testnet is where we are testing the functionality that will go in the future to the Cardano Blockchain. Our latest release is Jormungandr Version 5.0. Which is a big release because it’s the first version the Jormungandr Testnode that can connect to other computers in the network. So it breaks the limits of the “self-node” or the “blockchain in a box” concepts that we were using up to this moment.
 
 In order to have a successful release of this version we require the help of everyone in the company to test the capacity of our testnet and help us clarify the installation instructions.
@@ -145,8 +143,6 @@ We see that we have the 1,000 tokens we sent and that the account is not delegat
 Obviously one of the first things you want to do with a blockchain is to send and receive tokens.
 
 So create another address, or ask a friend for their address, and exchange tokens between each other.
-
-`TODO`
 
 ## Delegate your stake
 Now that you have seen your addresses are able to send and receive tokens. You can delegate your stake (not your tokens) to a stake pool.
