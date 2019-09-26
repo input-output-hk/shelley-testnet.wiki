@@ -19,7 +19,7 @@ With jormungandr 0.3.3 we are also launching a new library for javascript develo
 
 
 
-## How to guides
+## How to guides (only for the self-node)
 
 - How To
   - [Install from source](How-to-install-from-source)
