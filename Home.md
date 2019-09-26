@@ -7,7 +7,12 @@ In this space, we will publish documentation about the most recent developments.
 
 [Release Notes](https://github.com/input-output-hk/jormungandr/releases)
 
-## News
+## New
+
+## How to setup a Jormungandr Networking Node
+   The networked testnet phase allows IOHK – and more importantly, the community – to test the behavior of an Ouroboros-based decentralized network before making changes to mainnet. 
+   [More details here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0))
+
 
 ### Javascript SDK: How to install the example faucet app?
 With jormungandr 0.3.3 we are also launching a new library for javascript developers to be able to connect to the rust node. You can find the code [here](https://github.com/input-output-hk/js-chain-libs) and the tutorial [here](https://github.com/input-output-hk/shelley-testnet/wiki/JavaScript-SDK:---How-to-install-the-example-faucet-app%3F).
