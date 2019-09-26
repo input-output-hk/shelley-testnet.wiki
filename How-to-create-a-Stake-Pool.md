@@ -4,7 +4,7 @@ Please check these links for more details on **Staking and Delegation**:
 * [Cardano Stake Pool FAQ](https://staking.cardano.org/faq/)
 
 ### Scenario prerequisites:
-1. execute bootstrap script - `bash bootstrap -g -s 2 -e 50`
+1. execute bootstrap script - `bash bootstrap -g -s 2 -e 200`
 2. start the node 
 
 ### In order to create a Stake Pool you need to follow the below steps:
@@ -53,6 +53,9 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 jcli certificate new stake-pool-registration \
     --kes-key ${POOL_KES_PK} \
     --vrf-key ${POOL_VRF_PK} \
+    ----owner ${ACCOUNT_PK} \
+    --start-validity 0  \
+    --management-threshold 1 \
     --serial 1010101010 > stake_pool.cert
 
 cat stake_pool.cert
@@ -106,5 +109,5 @@ $ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
 
 ### Final notes:
 1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
-2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script --> `bash bootstrap -g -s 2 -e 50`
+2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script --> `bash bootstrap -g -s 2 -e 200`
 
