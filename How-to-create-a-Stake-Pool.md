@@ -107,6 +107,39 @@ $ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
       date: "0.375"
 ```
 
+### 7. Retrieve your stake pool id (NodeId)
+```
+cat stake_pool.cert | jcli certificate get-stake-pool-id | tee stake_pool.id
+ea830e5d9647af89a5e9a4d4089e6e855891a533316adf4a42b7bf1372389b74
+```
+
+### 8. Check that your Stake Pool appears in the list of available stake pools
+```
+$ jcli rest v0 stake get --host "http://127.0.0.1:9000/api"
+---
+epoch: 31117
+stake:
+  dangling: 0
+  pools:
+    - - ec1edd225a8955f2f38ba2a7eac7d55c6b23401c45dd96e94ce9d95a987fb420
+      - 10000000000000
+    - - 69e052e7e05577248e4f6134b94d5fa270f7981ba58100f9af90c668c44fdf13
+      - 10000000000000
+    - - 9bed8a1e1b2707dd67e3c170ac1f65122752e1e0d7096ddfc1b152939b98b365
+      - 10000000000000
+    - - 1e6d44a104f93ed1f912e216af7c841020db5788b4f929559d7a5e441f9a733e
+      - 10000000000000
+    - - 7149327a8f175ec578a50c4a27bcadc7d8d4b5d576fd2b413c73b10ce788cfab
+      - 10000000000000
+    - - ea830e5d9647af89a5e9a4d4089e6e855891a533316adf4a42b7bf1372389b74
+      - 0
+    - - aff85e2539f230f549961ce9d1821426dd17556624fac178cee9b5fdc3b37719
+      - 10000000000000
+    - - 02ca4ce7c8704a6d25430ff4c3fd2d6539e0c6cc616769eb4406ab89f4a3bbbe
+      - 10000000000000
+```
+
+
 ### Final notes:
 1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
 2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script --> `bash bootstrap -g -s 2 -e 200`
