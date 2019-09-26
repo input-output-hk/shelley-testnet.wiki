@@ -145,6 +145,9 @@ stake:
       - 10000000000000
 ```
 
-
 ### Final notes:
 1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
+2. Next, you can create the `node_secret.yaml` as [here](https://input-output-hk.github.io/jormungandr/quickstart/04_leader_candidate.html) and start the node using the provided `genesis-hash` in order to be able to created blocks when your stake pool is winning the right to do it.
+```
+jormungandr --genesis-block-hash asdf1234... --config config.yaml --secret node_secret.yaml
+```
