@@ -4,8 +4,14 @@ Please check these links for more details on **Staking and Delegation**:
 * [Cardano Stake Pool FAQ](https://staking.cardano.org/faq/)
 
 ### Scenario prerequisites:
-1. execute bootstrap script - `bash bootstrap -g -s 2 -e 200`
-2. start the node 
+#### Single node scenario
+1. execute bootstrap script -> `bash bootstrap -g -s 2 -e 200`
+2. start the node
+#### Network scenario
+1. start your node by providing 1 trusted-peer
+```
+jormungandr ---config nodeconfig.yaml --genesis-block-hash 875f778274389cc09474b7ec75a60503aca681dfb15abad1d58ae476977c009f
+```
 
 ### In order to create a Stake Pool you need to follow the below steps:
 
@@ -142,5 +148,3 @@ stake:
 
 ### Final notes:
 1. Now you can delegate the stake of different accounts to the new Stake Pool ID but it will be effective starting with next epoch.
-2. In order to test this functionality, you can set slots_per_epoch to a lower value when executing the bootstrap script --> `bash bootstrap -g -s 2 -e 200`
-
