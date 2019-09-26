@@ -8,7 +8,7 @@ Please check these links for more details on **Staking and Delegation**:
 1. execute bootstrap script -> `bash bootstrap -g -s 2 -e 200`
 2. start the node
 #### Network scenario
-1. start your node by providing 1 trusted-peer
+1. start your node by providing at least 1 valid trusted-peer
 ```
 jormungandr ---config nodeconfig.yaml --genesis-block-hash 875f778274389cc09474b7ec75a60503aca681dfb15abad1d58ae476977c009f
 ```
