@@ -59,7 +59,7 @@ storage: /tmp/jormungandr
 1. In terminal, go to the directory where you extracted you can execute the node
 ```bash
 ./jormungandr --config ./node-config.yaml \
---genesis-block-hash 1f077794039a53309576b35dcd1121375d548db0aeb0b3770a7956cba1a44201 \
+--genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770 \
 --log-level=info
 ```
 
