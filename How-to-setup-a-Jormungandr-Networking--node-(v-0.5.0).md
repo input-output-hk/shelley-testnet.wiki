@@ -120,6 +120,13 @@ jormungandr --config node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad
 ```
 1.Then you will see node running.
 
+#### Note on antivirus software
+Some antivirus are detecting jormungandr and jcli as a virus.
+This due to the fact that is a binary downloaded from the internet and your antivirus is trying to protect you from malicious executables.
+In this case, you just need to create an exception for jormungandr and it will continue to work.
+Or wait a couple of days and we will have chocolatey installers that are going to be signed and then the flag will disappear.
+
+
 # Using the testnet
 
 Now that you have successfully connected your node to the testnet you will want to use it.
