@@ -143,7 +143,7 @@ with the receiver address, we can now receive and send tokens.
 
 ## Request tokens from the faucet
 Now that you have an address
-1. Go to the faucet page: https://testnet.iohkdev.io/cardano/shelley/faucet/
+1. Go to the faucet page:  https://testnet.iohkdev.io/shelley/tools/faucet/
 1. Type the address you generated before
 
 > A faucet is an account that is used to disperse tokens so that the community can use them in the testnet.
@@ -153,7 +153,7 @@ Let's check the balance of the receiver account
 
 <a id="code-snippet--receiver-account-balance"></a>
 ```bash
-jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:8443/api
+jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:3101/api
 ```
 
 ```text
@@ -195,7 +195,7 @@ The same way that you check your balance, you can see where your stake is delega
 So use the same instructions and verify that the delegate parameter is
 
 ```bash
-jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:8443/api
+jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:3101/api
 ```
 
 ```yaml
