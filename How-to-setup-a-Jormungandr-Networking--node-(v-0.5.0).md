@@ -17,7 +17,7 @@ Please submit your questions related to documentation and technical problems to 
 ### How to install Jormungandr Networking in Linux / Mac ?
 
 1. Download version 0.5 of jormungandr.
-[https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz* 
+[https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz*
 
 ![img](./images/v05_releases.png)
 
@@ -28,20 +28,20 @@ Please submit your questions related to documentation and technical problems to 
 ![img](./images/v05_linux_list_files.png)
 
 1. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
- 
+
 ```yaml
---- 
-log: 
+---
+log:
   format: plain
   level: debug
   output: stderr
-p2p: 
+p2p:
   listen_address: /ip4/0.0.0.0/tcp/3100
-  public_address: 
-  topics_of_interest: 
+  public_address:
+  topics_of_interest:
     blocks: high
     messages: high
-  trusted_peers: 
+  trusted_peers:
     - /ip4/3.123.177.192/tcp/3000
     - /ip4/52.57.157.167/tcp/3000
     - /ip4/3.123.155.47/tcp/3000
@@ -49,7 +49,7 @@ p2p:
     - /ip4/3.112.185.217/tcp/3000
     - /ip4/18.139.40.4/tcp/3000
     - /ip4/18.140.134.230/tcp/3000
-rest: 
+rest:
   listen: "127.0.0.1:3101"
 storage: /tmp/jormungandr
 ```
@@ -65,7 +65,7 @@ storage: /tmp/jormungandr
 
 ![img](./images/v05_starting_node.png)
 
-1. End 
+1. End
 
 ### How to Install Jormungandr on Windows?
 
@@ -83,20 +83,50 @@ storage: /tmp/jormungandr
 
 
 1. Then you can list the files:
-`dir` 
+`dir`
+You will see two files:
+    * jormungandr which is the node itself.
+    * jcli which is the tool we use to interact with the node.
 
-1. Then download the configuration file from: `node-config.yaml `
+1. Create the configuration file: `node-config.yaml` in any plain text editor (notepad, etc.)  and save it to the same folder as `Jormungandr` and `jcli`
+
+```yaml
+---
+log:
+  format: plain
+  level: debug
+  output: stderr
+p2p:
+  listen_address: /ip4/0.0.0.0/tcp/3100
+  public_address:
+  topics_of_interest:
+    blocks: high
+    messages: high
+  trusted_peers:
+    - /ip4/3.123.177.192/tcp/3000
+    - /ip4/52.57.157.167/tcp/3000
+    - /ip4/3.123.155.47/tcp/3000
+    - /ip4/3.115.57.216/tcp/3000
+    - /ip4/3.112.185.217/tcp/3000
+    - /ip4/18.139.40.4/tcp/3000
+    - /ip4/18.140.134.230/tcp/3000
+rest:
+  listen: "127.0.0.1:3101"
+storage: /tmp/jormungandr
+```
+
+
 Now you can execute the node
 ```powershell
-jormungandr --config node-config.yaml 
---genesis-block-hash 1f077794039a53309576b35dcd1121375d548db0aeb0b3770a7956cba1a44201 
+jormungandr --config node-config.yaml
+--genesis-block-hash 1f077794039a53309576b35dcd1121375d548db0aeb0b3770a7956cba1a44201
 --log-level=info
 ```
 1.Then you will see node running.
 
 # Using the testnet
 
-Now that you have successfully connected your node to the testnet you will want to use it. 
+Now that you have successfully connected your node to the testnet you will want to use it.
 Although this information is correct, it will need to be specified for the jormungandr networking.
 
 ## Generate an address (to receive funds)
@@ -122,7 +152,7 @@ Now that you have an address
 
 > A faucet is an account that is used to disperse tokens so that the community can use them in the testnet.
 
-## Checking the address balance 
+## Checking the address balance
 Let's check the balance of the receiver account
 
 <a id="code-snippet--receiver-account-balance"></a>
@@ -148,9 +178,9 @@ So create another address, or ask a friend for their address, and exchange token
 Now that you have seen your addresses are able to send and receive tokens. You can delegate your stake (not your tokens) to a stake pool.
 
 ```bash
-    ACCOUNT_SK=$(cat receiver_secret.key) 
+    ACCOUNT_SK=$(cat receiver_secret.key)
     STAKE_POOL_ID= $(cat stake_pool.id) <--- get this from an stake pool operator
-    
+
     ACCOUNT_PK=$(echo ${ACCOUNT_SK} | jcli key to-public)
     ACCOUNT_ADDR=$(jcli address account --testing $ACCOUNT_PK)
 
@@ -184,16 +214,16 @@ As we know a stake pool agregates the stake (not the coins) of several individua
 A stake pool operator is highly technical job, that systems administration skills so read the following summaries under that assumption.
 
 Creating a stake pool is as simple as:
-* creating a certificate, where you claim you are a stake pool. 
+* creating a certificate, where you claim you are a stake pool.
 * Registering it on the blockchain
 * Getting others to delegate their stake to you.
 * Make sure your node is running when it's your turn to validate a block.
 
-Follow the tutorial: [How to create a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool) 
+Follow the tutorial: [How to create a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
 
 ### Share your stake pool id.
 Once you have created the stake pool. You will have a `stake_pool.id` file.
-you can share that file with people who are part of the testnet 
+you can share that file with people who are part of the testnet
 and they can use it to delegate stake to you.
 
 They just need to follow the instruction in the section *Delegate your stake*.
@@ -207,4 +237,3 @@ This could be achieved several ways:
 * You could setup your node in colocation facility
 * You could use a virtual server in a cloud provider
 * You could use a computer in your home, if you setup port forwarding in your home router.
-
