@@ -31,7 +31,7 @@ Please submit your questions related to documentation and technical problems to 
 ---
 log:
   format: plain
-  level: debug
+  level: info
   output: stderr
 p2p:
   listen_address: /ip4/0.0.0.0/tcp/3100
@@ -92,7 +92,7 @@ You will see two files:
 ---
 log:
   format: plain
-  level: debug
+  level: info
   output: stderr
 p2p:
   listen_address: /ip4/0.0.0.0/tcp/3100
