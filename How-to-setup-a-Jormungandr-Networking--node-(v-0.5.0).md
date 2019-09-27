@@ -30,25 +30,26 @@ Please submit your questions related to documentation and technical problems to 
 ```yaml
 ---
 log:
-  format: plain
-  level: info
-  output: stderr
+  format: "plain"
+  level: "info"
+  output: "stderr"
 p2p:
-  listen_address: /ip4/0.0.0.0/tcp/3100
+  listen_address: "/ip4/0.0.0.0/tcp/3100"
   public_address:
   topics_of_interest:
-    blocks: high
-    messages: high
-  trusted_peers: [/ip4/3.123.177.192/tcp/3000,
-                  /ip4/3.123.155.47/tcp/3000,
-                  /ip4/52.57.157.167/tcp/3000,
-                  /ip4/3.112.185.217/tcp/3000,
-                  /ip4/18.140.134.230/tcp/3000,
-                  /ip4/18.139.40.4/tcp/3000,
-                  /ip4/3.115.57.216/tcp/3000]
+    blocks: "high"
+    messages: "high"
+  trusted_peers:
+    - "/ip4/3.123.177.192/tcp/3000"
+    - "/ip4/3.123.155.47/tcp/3000"
+    - "/ip4/52.57.157.167/tcp/3000"
+    - "/ip4/3.112.185.217/tcp/3000"
+    - "/ip4/18.140.134.230/tcp/3000"
+    - "/ip4/18.139.40.4/tcp/3000"
+    - "/ip4/3.115.57.216/tcp/3000"
 rest:
   listen: "127.0.0.1:3101"
-storage: /tmp/jormungandr
+storage: "/tmp/jormungandr"
 ```
 
 1. In terminal, go to the directory where you extracted you can execute the node
