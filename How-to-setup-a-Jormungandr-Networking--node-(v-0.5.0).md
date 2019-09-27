@@ -16,10 +16,8 @@ Please submit your questions related to documentation and technical problems to 
 
 ### How to install Jormungandr Networking in Linux / Mac ?
 
-1. Download version 0.5 of jormungandr.
+1. Download version 0.5 or later of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz*
-
-![img](./images/v05_releases.png)
 
 1. Extract the files, either use the terminal or double click `
 
@@ -69,7 +67,7 @@ storage: /tmp/jormungandr
 
 ### How to Install Jormungandr on Windows?
 
-1. Download version 0.5 of jormungandr.
+1. Download version 0.5 (or later) of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/)
 
 1. Select the jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip
@@ -118,9 +116,7 @@ storage: /tmp/jormungandr
 
 Now you can execute the node
 ```powershell
-jormungandr --config node-config.yaml
---genesis-block-hash 1f077794039a53309576b35dcd1121375d548db0aeb0b3770a7956cba1a44201
---log-level=info
+jormungandr --config node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770 --log-level=info
 ```
 1.Then you will see node running.
 
