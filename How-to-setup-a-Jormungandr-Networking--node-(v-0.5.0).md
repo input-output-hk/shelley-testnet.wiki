@@ -39,7 +39,7 @@ p2p:
   topics_of_interest:
     blocks: high
     messages: high
-  trusted_peers:[/ip4/3.123.177.192/tcp/3000,
+  trusted_peers: [/ip4/3.123.177.192/tcp/3000,
                   /ip4/3.123.155.47/tcp/3000,
                   /ip4/52.57.157.167/tcp/3000,
                   /ip4/3.112.185.217/tcp/3000,
@@ -99,7 +99,7 @@ p2p:
   topics_of_interest:
     blocks: high
     messages: high
-  trusted_peers:[/ip4/3.123.177.192/tcp/3000,
+  trusted_peers: [/ip4/3.123.177.192/tcp/3000,
                   /ip4/3.123.155.47/tcp/3000,
                   /ip4/52.57.157.167/tcp/3000,
                   /ip4/3.112.185.217/tcp/3000,
