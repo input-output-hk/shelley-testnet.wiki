@@ -28,7 +28,6 @@ Please submit your questions related to documentation and technical problems to 
 1. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
 
 ```yaml
----
 log:
   format: "plain"
   level: "info"
