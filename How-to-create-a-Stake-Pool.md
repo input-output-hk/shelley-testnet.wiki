@@ -94,13 +94,10 @@ d1199cfd9a2263b03e39aafd3a78cf26d02cc785ea9a5b6d70f346087fdd5217
 More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/registering_stake_pool.html).
 
 ### 6. Send the signed Stake Pool certificate to the blockchain 
-```text
-bash faucet-send-certificate.sh stake_pool.signcert
-```
+Use [this guide](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-command-line) to create a transaction for sending the Certificate to the blockchain. 
+
 **Notes**: 
-1. By not providing any parameter to `faucet-send-certificate.sh` we tell the script to use the Faucet address to pay for the transaction fee (somebody should pay for the transaction fee).
-2. In order for the transaction to be included in the blockchain, you need to wait for 1 new block to be created.
-3. More details about the `faucet-send-certificate.sh` can be found [here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-faucet-send-certificate.sh-script)
+1. In order for the transaction to be included in the blockchain, you need to wait for 1 new block to be created.
 ```text
 $ jcli rest v0 message logs -host "http://127.0.0.1:8443/api"
 ---
