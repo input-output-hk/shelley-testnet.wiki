@@ -7,7 +7,7 @@ There is no specific indication saying that the node is up/down/synced but we ha
 - lastBlockTime - the time of the latest block
 - uptime - the number of seconds from whe the node got started
 ```
-C:\Users\Dorin>jcli rest v0 node stats get --host "http://127.0.0.1:9000/api"
+jcli rest v0 node stats get --host "http://127.0.0.1:9000/api"
 ---
 blockRecvCnt: 351
 lastBlockDate: "220.1821"
@@ -28,7 +28,7 @@ uptime: 1057
 - **lastBlockTime** - ****the time of the latest block is not know****
 - uptime - the number of seconds from whe the node got started
 ```
-C:\Users\Dorin>jcli rest v0 node stats get --host "http://127.0.0.1:9000/api"
+jcli rest v0 node stats get --host "http://127.0.0.1:9000/api"
 ---
 blockRecvCnt: 0
 lastBlockDate: "219.43104"
