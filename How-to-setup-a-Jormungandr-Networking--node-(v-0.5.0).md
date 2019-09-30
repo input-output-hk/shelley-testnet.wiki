@@ -98,8 +98,7 @@ rest:
   listen: "127.0.0.1:3101"
 ```
 
-
-Now you can start the node(in CMD or PowerShell).
+Now you can start the node(in CMD or PowerShell) by executing the below command in the location where all 3 files were saved.
 ```powershell
 jormungandr --config node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770
 ```
