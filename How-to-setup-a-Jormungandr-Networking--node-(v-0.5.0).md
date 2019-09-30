@@ -69,21 +69,9 @@ storage: "/tmp/jormungandr"
 1. Download version 0.5 (or later) of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/)
 
-1. Select the jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip
+1. Download the jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip
 
-
-1. Open PowerShell as Administrator
-
-
-1. Decompress the file:
-`expand-archive jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip`
-
-
-1. Then you can list the files:
-`dir`
-You will see two files:
-    * jormungandr which is the node itself.
-    * jcli which is the tool we use to interact with the node.
+1. Decompress the file in a new folder:
 
 1. Create the configuration file: `node-config.yaml` in any plain text editor (notepad, etc.)  and save it to the same folder as `Jormungandr` and `jcli`
 
@@ -108,7 +96,6 @@ p2p:
                   /ip4/3.115.57.216/tcp/3000]
 rest:
   listen: "127.0.0.1:3101"
-storage: /tmp/jormungandr
 ```
 
 
