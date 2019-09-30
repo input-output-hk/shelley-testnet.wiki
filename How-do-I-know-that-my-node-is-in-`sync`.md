@@ -3,7 +3,7 @@
 2. For all the below commands, for `--host` parameter you need to use the port/address you configured under the node configuration file for `rest/listen` parameter;
 ```
 rest:
-  listen: "127.0.0.1:9000"
+  listen: "127.0.0.1:3101"
 ```
 
 There is no specific indication saying that the node is up/down/synced but we have some options that can help us.
@@ -36,7 +36,7 @@ uptime: 1057
 - **lastBlockTime** - ****the time of the latest block is not know****
 - uptime - the number of seconds from whe the node got started
 ```
-jcli rest v0 node stats get --host "http://127.0.0.1:9000/api"
+jcli rest v0 node stats get --host "http://127.0.0.1:3101/api"
 ---
 blockRecvCnt: 0
 lastBlockDate: "219.43104"
