@@ -1,3 +1,11 @@
+### Scenario prerequisites:
+1. You already **started **the **node **
+2. For all the below commands, for `--host` parameter you need to use the port/address you configured under the node configuration file for `rest/listen` parameter;
+```
+rest:
+  listen: "127.0.0.1:9000"
+```
+
 There is no specific indication saying that the node is up/down/synced but we have some options that can help us.
 
 ### The below output is a good indication that the node is ok/synced to the blockchain. 
