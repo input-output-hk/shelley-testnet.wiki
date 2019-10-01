@@ -54,3 +54,5 @@ If everything is fine and you did not receive any error, the last line of the sc
 ```
 jcli rest v0 stake-pools get --host "http://127.0.0.1:3101/api"
 ```
+
+Next, you can start the node as a '[leader candidate](https://input-output-hk.github.io/jormungandr/quickstart/05_leader_candidate.html)' but this is for a different tutorial.  
