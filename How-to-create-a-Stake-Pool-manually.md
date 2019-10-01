@@ -96,7 +96,9 @@ More details [here](https://input-output-hk.github.io/jormungandr/stake_pool/reg
 ### 6. Send the signed Stake Pool certificate to the blockchain 
 
 You have 2 options:
+
 6.1 Use `send-certificate.sh` script as explained [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-script)
+
 6.2 Use [this guide](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-command-line) to `manually` create a transaction for sending the Certificate to the blockchain. 
 
 **Notes**: 
