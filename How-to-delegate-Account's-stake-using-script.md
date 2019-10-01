@@ -4,7 +4,7 @@
 3. you already have an Account address with enough funds to pay for the transaction fee (> 12000 Lovelace)
 
 #### Network scenario
-1. download/copy the script in the same location as the node-config.yaml file
+1. download/copy the `delegate-account.sh` script in the same location as the node-config.yaml file
 2. check the existing stake pools and select one to which to delegate your stake
 3. delegate the stake to the selected Stake Pool ID
 
