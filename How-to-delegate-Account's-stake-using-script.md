@@ -40,7 +40,7 @@ usage: delegate-account.sh <STAKE_POOL_ID> <REST-LISTEN-PORT> <ACCOUNT-SK>
 
 2.3 Check the available stake pools and select one of them
 
-****Note****: In the above command, for the `--host` parameter, make sure to use the same value you used in node configuration (node-config.yaml) for the rest/listen parameter.
+**Note**: In the below commands, for the `--host` parameter, make sure to use the same value you used in node configuration (node-config.yaml) for the rest/listen parameter.
 
 ```
 $ jcli rest v0 stake get --host "http://127.0.0.1:3101/api"
