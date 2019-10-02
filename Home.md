@@ -1,13 +1,13 @@
 Welcome to the shelley-testnet wiki!
 
-In this space, we will publish documentation about the most recent developments.
+In this space, we will publish documentation about the most recent developments. Please note that we will be providing more content for the networking node soon. 
 
 
 [Weekly Updates in the Cardano Forum](https://forum.cardano.org/search?q=%22rollout%20rollup%22%20%20category%3A13%20order%3Alatest)
 
 [Release Notes](https://github.com/input-output-hk/jormungandr/releases)
 
-## New
+## New Documentation for the Networking Node
 
 ## How to setup a Jormungandr Networking Node
    The networked testnet phase allows IOHK – and more importantly, the community – to test the behavior of an Ouroboros-based decentralized network before making changes to mainnet. 
@@ -31,6 +31,6 @@ With jormungandr 0.3.3 we are also launching a new library for javascript develo
 
 - [FAQ](Shelley-Testnet-Support)
 
-## Video tutorials to install the self node 
+## Video tutorials (only for the self-node)
 
 [![How to install](http://img.youtube.com/vi/dhri33gWdgU/0.jpg)](https://www.youtube.com/playlist?list=PLnPTB0CuBOBzHmIMplX6BT6F3tzKOSFG5 "Shelley Testnet self node")
