@@ -14,18 +14,19 @@ Please submit your questions related to documentation and technical problems to 
 * for linux and mac
 * for windows
 
-### How to install Jormungandr Networking in Linux / Mac ?
+### How to install Jormungandr Networking in Linux / Mac
 
 1. Download version 0.5 or later of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz*
 
-1. Extract the files, either use the terminal or double click `
+2. Extract the files, either use the terminal or double click `
 
-1. Then you can list the files:
+3. Then you can list the files:
 `ls -lrt`
+
 ![img](./images/v05_linux_list_files.png)
 
-1. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
+4. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
 
 ```yaml
 log:
@@ -51,29 +52,28 @@ rest:
 storage: "/tmp/jormungandr"
 ```
 
-1. In terminal, go to the directory where you extracted you can execute the node
+5. In terminal, go to the directory where you extracted you can execute the node
 ```bash
 ./jormungandr --config ./node-config.yaml \
 --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770 \
 --log-level=info
 ```
 
-1. Once you start the node it will look like this:
+6. Once you start the node it will look like this:
 
 ![img](./images/v05_starting_node.png)
 
-1. End
 
-### How to Install Jormungandr on Windows?
+### How to Install Jormungandr on Windows
 
-1. Download version 0.5 (or later) of jormungandr.
+1. Download the latest version of jormungandr (> v0.5.0)
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/)
 
-1. Download the jormungandr-v0.5.0-x86_64-pc-windows-gnu.zip
+2. Download the jormungandr-v_x.y.z_-x86_64-pc-windows-gnu.zip
 
-1. Decompress the file in a new folder:
+3. Decompress the file in a new folder
 
-1. Create the configuration file: `node-config.yaml` in any plain text editor (notepad, etc.)  and save it to the same folder as `Jormungandr` and `jcli`
+4. Create the configuration file: `node-config.yaml` in any plain text editor (notepad, etc.) and save it to the same folder as `Jormungandr` and `jcli`
 
 ```yaml
 ---
@@ -98,14 +98,15 @@ rest:
   listen: "127.0.0.1:3101"
 ```
 
-Now you can start the node(in CMD or PowerShell) by executing the below command in the location where all 3 files were saved.
+5. Start the node(using CMD or PowerShell) by executing the below command in the **same location** where all 3 files were saved.
 ```powershell
 ./jormungandr --config node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770
 ```
-1.Then you will see node running.
+
+6. Let the node run for a couple of minutes and check if it is [`synced` to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
 
 #### Note on antivirus software
-Some antivirus are detecting jormungandr and jcli as a virus.
+Some antivirus software is detecting jormungandr and jcli as a virus.
 This due to the fact that is a binary downloaded from the internet and your antivirus is trying to protect you from malicious executables.
 In this case, you just need to create an exception for jormungandr and it will continue to work.
 Or wait a couple of days and we will have chocolatey installers that are going to be signed and then the flag will disappear.
@@ -117,7 +118,10 @@ Now that you have successfully connected your node to the testnet you will want 
 Although this information is correct, it will need to be specified for the jormungandr networking.
 
 ## Generate an address (to receive funds)
-Now we are going to create an address that will receive funds from the faucet
+
+Now we are going to create an address that will receive funds from the faucet. 
+
+You can create it manually, using the below steps in `GitBash` (installed automatically with `git`), or [with the script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-new-Address-using-script).
 
 <a id="code-snippet--creating-receiver-account"></a>
 ```bash
@@ -144,7 +148,7 @@ Let's check the balance of the receiver account
 
 <a id="code-snippet--receiver-account-balance"></a>
 ```bash
-jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:3101/api
+jcli rest v0 account get ACCOUNT_ADDRESS -h  http://127.0.0.1:3101/api
 ```
 
 ```text
@@ -157,12 +161,17 @@ value: 1000
 We see that we have the 1,000 tokens we sent and that the account is not delegating its stake.
 
 ## Transfer tokens between addresses
-Obviously one of the first things you want to do with a blockchain is to send and receive tokens.
 
+Obviously one of the first things you want to do with a blockchain is to send and receive tokens.
 So create another address, or ask a friend for their address, and exchange tokens between each other.
 
+You can use [this tutorial](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-funds-using-s) for sending funds between addresses. 
+
 ## Delegate your stake
+
 Now that you have seen your addresses are able to send and receive tokens. You can delegate your stake (not your tokens) to a stake pool.
+
+You can use the below commands (in `GitBash`) or [this script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-Account's-stake-using-script).
 
 ```bash
     ACCOUNT_SK=$(cat receiver_secret.key)
@@ -182,23 +191,25 @@ Now that you have seen your addresses are able to send and receive tokens. You c
 ```
 
 ## Check that your stake is delegated
-The same way that you check your balance, you can see where your stake is delegated.
+
+In the same way that you check your balance, you can see where your stake is delegated.
 So use the same instructions and verify that the delegate parameter is
 
 ```bash
-jcli rest v0 account get $(cat receiver_account.txt) -h  http://127.0.0.1:3101/api
+jcli rest v0 account get ACCOUNT_ADDRESS -h  http://127.0.0.1:3101/api
 ```
 
 ```yaml
 ---
 counter: 0
-delegation: ~ # Here you should see the address of the stake pool
+delegation: ~ # Here you should see the stake pool ID
 value: 1000
 ```
 
 ## Setting a stake pool operator
-As we know a stake pool agregates the stake (not the coins) of several individuals participating in the network.
-A stake pool operator is highly technical job, that systems administration skills so read the following summaries under that assumption.
+
+As we know a stake pool aggregates the stake (not the coins) of several individuals participating in the network.
+A stake pool operator is a highly technical job, that requires system administration skills so read the following summaries under that assumption.
 
 Creating a stake pool is as simple as:
 * creating a certificate, where you claim you are a stake pool.
@@ -206,21 +217,21 @@ Creating a stake pool is as simple as:
 * Getting others to delegate their stake to you.
 * Make sure your node is running when it's your turn to validate a block.
 
-Follow the tutorial: [How to create a stake pool](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool)
+Follow one of the tutorials: [How to create a stake pool manually](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool) or [How to create a Stake Pool using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool-using-script)
 
 ### Share your stake pool id.
-Once you have created the stake pool. You will have a `stake_pool.id` file.
-you can share that file with people who are part of the testnet
-and they can use it to delegate stake to you.
+
+Once you have created the stake pool. You will have a `stake_pool.id` file and you can share that file with people who are part of the testnet and they can use it to delegate stake to you.
 
 They just need to follow the instruction in the section *Delegate your stake*.
 
 ### Setup your node to be available on the network
-Finally as a stake pool operator you need to make sure your node (i.e. your server) is discoverable by the network.
+
+Finally, as a stake pool operator, you need to make sure your node (i.e. your server) is discoverable by the network.
 That is done by changing the parameter `public_adress` in the config.yaml file in your node.
 Your server must be discoverable from the public internet.
-This could be achieved several ways:
+This could be achieved in several ways:
 
-* You could setup your node in colocation facility
+* You could set up your node in a colocation facility
 * You could use a virtual server in a cloud provider
-* You could use a computer in your home, if you setup port forwarding in your home router.
+* You could use a computer in your home if you set up port forwarding in your home router and open the required ports on the local firewall
