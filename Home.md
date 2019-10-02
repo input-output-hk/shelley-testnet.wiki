@@ -15,7 +15,7 @@ This section provides information on how to set up the networking node. Please n
    [More details here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0))
 
 
-### Javascript SDK: How to install the example faucet app?
+### Javascript SDK: How to install the example faucet app
 With jormungandr 0.3.3 we are also launching a new library for javascript developers to be able to connect to the rust node. You can find the code [here](https://github.com/input-output-hk/js-chain-libs) and the tutorial [here](https://github.com/input-output-hk/shelley-testnet/wiki/JavaScript-SDK:---How-to-install-the-example-faucet-app%3F).
 
 
