@@ -1,3 +1,7 @@
+## This article was **deprecated**. Please check the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0)).
+
+
+***
 
 Follow the instructions below or watch this video tutorial: [Jormungandr bootstrappig](https://youtu.be/M%5F7ZJKQnv%5FY)
 
