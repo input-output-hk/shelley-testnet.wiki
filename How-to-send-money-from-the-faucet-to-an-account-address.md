@@ -1,3 +1,8 @@
+## This article was **deprecated**. Please check the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-funds-using-script).
+
+
+***
+
 
 Follow the instructions below or watch this video tutorial: [Jormungandr send transactions](https://youtu.be/6YFoitp-hsw)
 
