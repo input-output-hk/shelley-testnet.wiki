@@ -37,8 +37,8 @@ uptime: 1057
 - **blockRecvCnt** - **0** means that no block was yet received (in **907 **seconds)
 - lastBlockHash - this is the hash of the latest block created by the blockchain 
 - lastBlockDate - the date of the latest block - `epoch.slot`
-- **lastBlockTime** - ****the time of the latest block is not know****
-- **uptime **- the number of seconds from whe **the node got started**
+- **lastBlockTime** - **the time of the latest block is not know**
+- **uptime** - the number of seconds from whe **the node got started**
 ```
 jcli rest v0 node stats get --host "http://127.0.0.1:3101/api"
 ---
