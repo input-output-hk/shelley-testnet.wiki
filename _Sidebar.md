@@ -9,7 +9,7 @@
   - [How to send funds using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-funds-using-script)
   - [How to send a Certificate to the blockchain using the command line](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-the-command-line)
   - [How to send a Certificate to the blockchain using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-script)
-- Self-Node (How Tos)
+- Deprecated: Self-Node (How Tos)
   - [Install from source](How-to-install-from-source)
   - [Start a self node](How-to-start-a-self-node)
   - [Send funds from faucet to account](How-to-send-money-from-the-faucet-to-an-account-address)
