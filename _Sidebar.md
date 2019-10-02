@@ -1,5 +1,5 @@
 - Networking (How-Tos)
-  - [Install a networking node](How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0))
+  - [Install a networking node](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(--v0.5.0))
   - [Check if node is `synced`](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
   - [How to create a new Address using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-new-Address-using-script)
   - [How to delegate Account's stake using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-Account's-stake-using-script)
