@@ -1,5 +1,5 @@
 ### Scenario prerequisites:
-1. You already **started **the **node **
+1. You already **started** the **node**
 2. For all the below commands, for `--host` parameter you need to use the port/address you configured under the node configuration file for `rest/listen` parameter;
 ```
 rest:
