@@ -1,4 +1,4 @@
-Welcome to the shelley-testnet wiki!
+Welcome to the Shelley testnet wiki!
 
 In this space, we will publish documentation about the most recent developments. Please note that we will be providing more content for the networking node soon. 
 
