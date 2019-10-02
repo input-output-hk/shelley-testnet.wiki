@@ -12,7 +12,7 @@ This section provides information on how to set up the networking node. Please n
 
 ## How to setup a Jormungandr Networking Node
    The networked testnet phase allows IOHK – and more importantly, the community – to test the behavior of an Ouroboros-based decentralized network before making changes to mainnet. 
-   [More details here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(v-0.5.0))
+   [More details here.](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-setup-a-Jormungandr-Networking--node-(--v0.5.0))
 
 
 ### Javascript SDK: How to install the example faucet app
