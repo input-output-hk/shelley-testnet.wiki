@@ -34,7 +34,7 @@ uptime: 1057
 ***
 
 ### The below output is a good indication that the node is **NOT** ok/synced to the blockchain. 
-- **blockRecvCnt** - **0** means that no block was yet received (in **907 **seconds)
+- **blockRecvCnt** - **0** means that no block was yet received (in **907** seconds)
 - lastBlockHash - this is the hash of the latest block created by the blockchain 
 - lastBlockDate - the date of the latest block - `epoch.slot`
 - **lastBlockTime** - **the time of the latest block is not know**
