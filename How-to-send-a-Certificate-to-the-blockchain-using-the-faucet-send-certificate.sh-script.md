@@ -1,3 +1,9 @@
+## This article was **deprecated**. Please check the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-script).
+
+
+***
+
+
 The `faucet-send-certificate.sh` script is automatically generated when you execute the `bootstrap` script.
 
 **Notes**:
