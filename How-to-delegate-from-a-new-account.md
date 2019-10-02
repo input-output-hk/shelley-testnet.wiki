@@ -1,4 +1,4 @@
-## This article was **deprecated**. Please check the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-Account's-stake-using-script).
+## This article was **deprecated**. Please find the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-Account's-stake-using-script).
 
 
 ***
