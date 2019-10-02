@@ -9,10 +9,10 @@ rest:
 There is no specific indication saying that the node is up/down/synced but we have some options that can help us.
 
 ### The below output is a good indication that the node is ok/synced to the blockchain. 
-- blockRecvCnt - the node already received 351 blocks 
+- blockRecvCnt - the node already **received 351 blocks** 
 - lastBlockHash - this is the hash of the latest block created by the blockchain
 - lastBlockDate - the date of the latest block - `epoch.slot`
-- lastBlockTime - the time of the latest block
+- lastBlockTime - the time of the latest block (**there is a time displayed**)
 - uptime - the number of seconds from whe the node got started
 ```
 jcli rest v0 node stats get --host "http://127.0.0.1:3101/api"
@@ -34,7 +34,7 @@ uptime: 1057
 - lastBlockHash - this is the hash of the latest block created by the blockchain 
 - lastBlockDate - the date of the latest block - `epoch.slot`
 - **lastBlockTime** - ****the time of the latest block is not know****
-- uptime - the number of seconds from whe the node got started
+- **uptime **- the number of seconds from whe **the node got started**
 ```
 jcli rest v0 node stats get --host "http://127.0.0.1:3101/api"
 ---
