@@ -1,3 +1,9 @@
+## This article was **deprecated**. Please check the updated version [here](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-delegate-Account's-stake-using-script).
+
+
+***
+
+
 Follow the instructions below or watch this video tutorial: [Jormungandr - Stake Delegation script](https://youtu.be/cr4vTPPE8ps)
 
 The `create-account-and-delegate.sh` script is automatically generated when you run the `bootstrap` script.
