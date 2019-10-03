@@ -134,12 +134,14 @@ jcli address account --testing $(cat receiver_public.key) | tee receiver_account
 ta1s5gpyg7tnvzjyq0t46xehcu5h2k2rwkjmgladja9ahlljygz0azcwvd45x2
 ```
 
-with the receiver address, we can now receive and send tokens.
+With the Account address, we can now receive and send tokens.
+
+**Note**: For sending funds/tokens from one account, you will need the `private key` of the account so make sure to save it for future use.
 
 ## Request tokens from the faucet
 Now that you have an address
 1. Go to the faucet page:  https://testnet.iohkdev.io/shelley/tools/faucet/
-1. Type the address you generated before
+1. Copy/paste the address you generated before
 
 > A faucet is an account that is used to disperse tokens so that the community can use them in the testnet.
 
@@ -234,4 +236,4 @@ This could be achieved in several ways:
 
 * You could set up your node in a colocation facility
 * You could use a virtual server in a cloud provider
-* You could use a computer in your home if you set up port forwarding in your home router and open the required ports on the local firewall
+* You could use a computer in your home if you set up port forwarding on your home router and open the required ports on the local firewall
