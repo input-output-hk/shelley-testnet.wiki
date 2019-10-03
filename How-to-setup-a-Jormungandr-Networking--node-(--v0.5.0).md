@@ -219,7 +219,7 @@ Creating a stake pool is as simple as:
 * Getting others to delegate their stake to you.
 * Make sure your node is running when it's your turn to validate a block.
 
-Follow one of the tutorials: [How to create a stake pool manually](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool) or [How to create a Stake Pool using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool-using-script)
+Follow the tutorial: [How to create a Stake Pool using script](https://github.com/input-output-hk/shelley-testnet/wiki/How-to-create-a-Stake-Pool-using-script)
 
 ### Share your stake pool id.
 
