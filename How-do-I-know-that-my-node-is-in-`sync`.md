@@ -31,6 +31,8 @@ txRecvCnt: 0
 uptime: 1057
 ```
 
+Basically, you should see that the output of the above command is updated over time. That means that the local node is syncing to the blockchain.
+
 ***
 
 ### The below output is a good indication that the node is **NOT** ok/synced to the blockchain. 
