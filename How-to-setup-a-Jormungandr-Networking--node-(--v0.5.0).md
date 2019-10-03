@@ -52,7 +52,7 @@ rest:
 storage: "/tmp/jormungandr"
 ```
 
-5. In terminal, go to the directory where you extracted you can execute the node
+5. In terminal, go to the directory where you extracted the files so you can execute the node
 ```bash
 ./jormungandr --config ./node-config.yaml \
 --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770 \
