@@ -66,6 +66,9 @@ storage: "/tmp/jormungandr"
 
 ![img](./images/v05_starting_node.png)
 
+7. Let the node run for a couple of minutes and [check if the node is synced to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
+
+**Note**: You will need to open a new `terminal` console in order to execute `jcli commands`.
 
 ### How to Install Jormungandr on Windows
 
