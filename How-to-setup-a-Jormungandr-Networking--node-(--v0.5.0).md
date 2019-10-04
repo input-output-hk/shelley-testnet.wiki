@@ -68,7 +68,7 @@ storage: "/tmp/jormungandr"
 
 7. Let the node run for a couple of minutes and [check if the node is synced to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
 
-**Note**: You will need to open a new `terminal` console in order to execute `jcli commands`.
+**Note**: You will need to open a new `terminal` console (in the same location with the rest of the above files) in order to execute `jcli commands`.
 
 ***
 
@@ -113,7 +113,7 @@ rest:
 
 6. Let the node run for a couple of minutes and check if it is [`synced` to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
 
-**Note**: You will need to open a new `cmd`, `PowerShell` or `GitBash` console in order to execute `jcli commands`.
+**Note**: You will need to open a new `cmd`, `PowerShell` or `GitBash` console (in the same location with the rest of the above files) in order to execute `jcli commands`.
 
 ***
 
