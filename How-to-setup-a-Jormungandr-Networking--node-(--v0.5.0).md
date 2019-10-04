@@ -70,6 +70,8 @@ storage: "/tmp/jormungandr"
 
 **Note**: You will need to open a new `terminal` console in order to execute `jcli commands`.
 
+***
+
 ### How to Install Jormungandr on Windows
 
 1. Download the latest version of jormungandr (> v0.5.0)
@@ -111,12 +113,19 @@ rest:
 
 6. Let the node run for a couple of minutes and check if it is [`synced` to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
 
+**Note**: You will need to open a new `cmd`, `PowerShell` or `GitBash` console in order to execute `jcli commands`.
+
+***
+
 #### Note on antivirus software
+
 Some antivirus software is detecting jormungandr and jcli as a virus.
 This due to the fact that is a binary downloaded from the internet and your antivirus is trying to protect you from malicious executables.
 In this case, you just need to create an exception for jormungandr and it will continue to work.
 Or wait a couple of days and we will have chocolatey installers that are going to be signed and then the flag will disappear.
 
+
+***
 
 # Using the testnet
 
