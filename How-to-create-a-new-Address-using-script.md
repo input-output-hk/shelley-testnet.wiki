@@ -44,7 +44,59 @@ Permitted arguments: account, utxo
 
 2.3 Execute the script (create a new Account address)
 ```
-$ bash createAddress.sh account
+bash createAddress.sh account
+```
+The result should be like below:
+```
+PRIVATE_KEY_SK: ed25519e_sk1nqh6fk0dm9p3tgvqcgt9had3ajn5pcmme04qp256p3g7tahxd9q9j4wgn2n250huxc5t38u0yjd9rtalrzae9t7xcwzhcz98jf4hamsgfmydk
+PUBLIC_KEY_PK: ed25519_pk165szfu0nd37eakuurxpvmesdmss6c7fdkzmqxrs8cxnyx9rxrhsqnv7dj5
+ADDRESS: ca1sh2jqf837dk8m8kmnsvc9n0xphwzrtre9kctvqcwqlq6vsc5vcw7q63gc9l
+```
+
+Now you can use the above Address to request funds from Faucet or for whatever you want.
+
+**Note**: The blockchain still does not know of this account. In order for that to happen, the Address should be included in a transaction. 
+
+***
+
+# Instructions for LINUX
+
+#### 1. Download the `createAddress.sh` script
+
+1.1 Open the `terminal` in the location where you have the rest of the files (`jcli`, `jormungandr`, `node-config.yaml, etc)
+
+1.2 Run the below command in order to download the `createAddress.sh` script into that location:
+
+```
+wget https://raw.githubusercontent.com/input-output-hk/shelley-testnet/master/scripts/createAddress.sh
+```
+
+1.3 Check that the script was downloaded into the current location by execting `ls` command into the terminal
+
+![saved_script](https://user-images.githubusercontent.com/29144964/66199825-42231380-e6a8-11e9-9668-181e2e078c73.jpg)
+
+
+#### 2. Execute the `createAddress.sh` script 
+
+2.1 Change the script permissions in order to be able to execute it
+
+```
+chmod +x createAddress.sh
+```
+
+2.2 Check the parameters required by the script
+```
+./createAddress.sh --help
+Permitted arguments: account, utxo
+```
+
+2.3 Execute the script (create a new Account address)
+```
+./createAddress.sh account
+```
+
+The result should be like below:
+```
 PRIVATE_KEY_SK: ed25519e_sk1nqh6fk0dm9p3tgvqcgt9had3ajn5pcmme04qp256p3g7tahxd9q9j4wgn2n250huxc5t38u0yjd9rtalrzae9t7xcwzhcz98jf4hamsgfmydk
 PUBLIC_KEY_PK: ed25519_pk165szfu0nd37eakuurxpvmesdmss6c7fdkzmqxrs8cxnyx9rxrhsqnv7dj5
 ADDRESS: ca1sh2jqf837dk8m8kmnsvc9n0xphwzrtre9kctvqcwqlq6vsc5vcw7q63gc9l
