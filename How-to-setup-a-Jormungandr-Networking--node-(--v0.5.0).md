@@ -111,6 +111,10 @@ rest:
 ./jormungandr --config node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770
 ```
 
+After the node will start, it should look like below:
+
+![started_node](https://user-images.githubusercontent.com/29144964/66194902-303c7300-e69e-11e9-87ac-e5631e8ae47a.jpg)
+
 6. Let the node run for a couple of minutes and check if it is [`synced` to the blockchain](https://github.com/input-output-hk/shelley-testnet/wiki/How-do-I-know-that-my-node-is-in-%60sync%60)
 
 **Note**: You will need to open a new `cmd`, `PowerShell` or `GitBash` console (in the same location with the rest of the above files) in order to execute `jcli commands`.
