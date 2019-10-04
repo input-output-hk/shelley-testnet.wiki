@@ -49,7 +49,7 @@ usage: delegate-account.sh <STAKE_POOL_ID> <REST-LISTEN-PORT> <ACCOUNT-SK>
 **Note**: In the below commands, for the `--host` parameter, make sure to use the same value you used in node configuration (node-config.yaml) for the rest/listen parameter.
 
 ```
-$ jcli rest v0 stake get --host "http://127.0.0.1:3101/api"
+$ ./jcli rest v0 stake get --host "http://127.0.0.1:3101/api"
 ---
 epoch: 221
 stake:
@@ -88,6 +88,21 @@ The below command will delegate all the stake of the account with the provided p
 
 ```
 bash delegate-account.sh b7b132fdff13b998da3313c93ce36a75e2ca2f52288e95d944c9a6d6ba9042f3 3101 ed25519e_sk1sqc3z9y0nu9pmk9zsxsfph9q64h4kf7yvu8w7jr5kf62trtrrevnsd0ryqjxswkwf2jkhgdrskv63egs8a5gyrp89vvst8xgdtak8nqgwu9m0
+```
+
+2.5 Check the Account status
+
+The value of the `delegation` field should be the same as the one if the Stake Pool ID.
+
+```
+./jcli rest v0 account get ca1s543cn5y2gltfamx80f89scsvnuue9n5p357rl4a7en4sdyvrlh56c9nzc2 --host "http://127.0.0.1:9000/api"
+---
+counter: 1
+delegation:
+  pools:
+    - - b7b132fdff13b998da3313c93ce36a75e2ca2f52288e95d944c9a6d6ba9042f3 
+      - 1
+value: 1000
 ```
 
 ***
@@ -170,6 +185,21 @@ The below command will delegate all the stake of the account with the provided p
 
 ```
 ./delegate-account.sh b7b132fdff13b998da3313c93ce36a75e2ca2f52288e95d944c9a6d6ba9042f3 3101 ed25519e_sk1sqc3z9y0nu9pmk9zsxsfph9q64h4kf7yvu8w7jr5kf62trtrrevnsd0ryqjxswkwf2jkhgdrskv63egs8a5gyrp89vvst8xgdtak8nqgwu9m0
+```
+
+2.5 Check the Account status
+
+The value of the `delegation` field should be the same as the one if the Stake Pool ID.
+
+```
+./jcli rest v0 account get ca1s543cn5y2gltfamx80f89scsvnuue9n5p357rl4a7en4sdyvrlh56c9nzc2 --host "http://127.0.0.1:9000/api"
+---
+counter: 1
+delegation:
+  pools:
+    - - b7b132fdff13b998da3313c93ce36a75e2ca2f52288e95d944c9a6d6ba9042f3 
+      - 1
+value: 1000
 ```
 
 ***
