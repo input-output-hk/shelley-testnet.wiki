@@ -28,7 +28,9 @@ Please submit your questions related to documentation and technical problems to 
 
 ![img](./images/v05_linux_list_files.png)
 
-4. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the same folder as `Jormungandr` and `jcli`
+4. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the **same folder** as `Jormungandr` and `jcli`
+
+- from terminal: `touch node-config.yaml`
 
 ```yaml
 log:
