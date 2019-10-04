@@ -2,6 +2,19 @@
 1. download/copy the `createAddress.sh` script in the same location as the node-config.yaml file
 2. create a new address
 
+#### Scenario description
+
+In order to create an Address, you need to:
+1. create a Private key --> `ADDR_SK=$(jcli key generate --type=ed25519extended)`
+2. create a Public Key for the above Private Key --> `ADDR_PK=$(echo ${ADDR_SK} | jcli key to-public)`
+3. create the Address for the above Public Key:
+- UTXO address --> `jcli address single ${ADDR_PK} --testing`
+- Account address --> `jcli address account ${ADDR_PK} --testing`
+
+The `createAddress.sh` script will execute all 3 above commands automatically and will return the 3 values. 
+
+***
+
 # Instructions for WINDOWS
 
 #### 1. Download the `createAddress.sh` script
