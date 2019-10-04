@@ -30,7 +30,8 @@ Please submit your questions related to documentation and technical problems to 
 
 4. Create the configuration file: `node-config.yaml` in any plain text editor and save it to the **same folder** as `Jormungandr` and `jcli`
 
-- from terminal: `touch node-config.yaml`
+- from terminal (create the new file): `touch node-config.yaml`
+- use the UI to copy/paste the below lines into the `node-config.yaml` file
 
 ```yaml
 log:
@@ -58,9 +59,7 @@ storage: "/tmp/jormungandr"
 
 5. In terminal, go to the directory where you extracted the files so you can execute the node
 ```bash
-./jormungandr --config ./node-config.yaml \
---genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770 \
---log-level=info
+./jormungandr --config ./node-config.yaml --genesis-block-hash adbdd5ede31637f6c9bad5c271eec0bc3d0cb9efb86a5b913bb55cba549d0770
 ```
 
 6. Once you start the node it will look like this:
