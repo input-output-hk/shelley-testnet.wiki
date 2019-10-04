@@ -71,7 +71,7 @@ Now you can use the above Address to request funds from Faucet or for whatever y
 wget https://raw.githubusercontent.com/input-output-hk/shelley-testnet/master/scripts/createAddress.sh
 ```
 
-1.3 Check that the script was downloaded into the current location by execting `ls` command into the terminal
+1.3 Check that the script was downloaded into the current location by executing `ls` command into the terminal
 
 ![saved_script](https://user-images.githubusercontent.com/29144964/66199825-42231380-e6a8-11e9-9668-181e2e078c73.jpg)
 
