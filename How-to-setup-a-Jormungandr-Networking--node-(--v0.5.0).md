@@ -19,10 +19,12 @@ Please submit your questions related to documentation and technical problems to 
 1. Download version 0.5 or later of jormungandr.
 [https://github.com/input-output-hk/jormungandr/releases/](https://github.com/input-output-hk/jormungandr/releases/) and select the *jormungandr-v0.5.0-x86_64-unknown-linux-gnu.tar.gz*
 
-2. Extract the files, either use the terminal or double click `
+2. Extract the files, either use the terminal or the UI/Files 
 
-3. Then you can list the files:
-`ls -lrt`
+- using the command line: `tar -xvzf jormungandr-v0.5.5-x86_64-unknown-linux-gnu.tar.gz`
+- using the UI: you can use the User Interface and the mouse to navigate where you saved the archive (as default in Downloads), create a new folder, copy the archive into the new folder and extract it by `right-click/extract here`
+
+3. Then you can list the files (if you are in command line): `ls -lrt`
 
 ![img](./images/v05_linux_list_files.png)
 
