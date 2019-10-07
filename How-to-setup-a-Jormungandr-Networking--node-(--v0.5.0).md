@@ -1,6 +1,6 @@
 As you know the Shelley Testnet is where we are testing the functionality that will go in the future to the Cardano Blockchain. Our latest release is Jormungandr Version 5.0. Which is a big release because it’s the first version the Jormungandr Testnode that can connect to other computers in the network. So it breaks the limits of the “self-node” or the “blockchain in a box” concepts that we were using up to this moment.
 
-In order to have a successful release of this version we require the help of everyone in the company to test the capacity of our testnet and help us clarify the installation instructions.
+In order to have a successful release of this version we require the help of everyone in the community to test the capacity of our testnet and help us clarify the installation instructions.
 
 So if you could please follow these instructions and let us know if you were successful or had problems. This will help us identify what problems the general public is going to have.
 
