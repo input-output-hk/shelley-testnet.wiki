@@ -113,4 +113,4 @@ jcli rest v0 message logs -host "http://127.0.0.1:9000/api"
     InABlock:
       date: "0.375"
 ```
-- **Only for users with some bash/scripting knowledge** - you can use the below script for `sending the certificate` after updating the values of `ACCOUNT_SK` (private key of the account paying for tx fees) and `REST_URL` (rest/listen node cofing parameter) parameters; - 
+- **Only for users with some bash/scripting knowledge** - you can use the below script for `sending the certificate` after updating the values of `ACCOUNT_SK` (private key of the account paying for tx fees) and `REST_URL` (rest/listen node cofing parameter) parameter - https://github.com/input-output-hk/shelley-testnet/wiki/How-to-send-a-Certificate-to-the-blockchain-using-script
